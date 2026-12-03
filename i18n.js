@@ -32,7 +32,6 @@
             'nav.selected': 'Wybrane publikacje',
             'nav.full': 'Wszystkie publikacje',
             'nav.teaching': 'Dydaktyka',
-            'nav.references': 'Referencje',
 
             'profile.title': 'Profil',
             'profile.desc': 'Łączę modelowanie procesowe, teledetekcję i metody oparte na danych, aby chronić zasoby wodne.',
@@ -153,7 +152,6 @@
             'nav.selected': 'مقالات منتخب',
             'nav.full': 'فهرست کامل مقالات',
             'nav.teaching': 'تدریس',
-            'nav.references': 'معرف‌ها',
 
             'profile.title': 'نمایه',
             'profile.desc': 'تلفیق مدل‌سازی فرآیندمحور، سنجش از دور و روش‌های داده‌محور برای حفاظت از منابع آب.',
