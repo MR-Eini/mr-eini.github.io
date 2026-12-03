@@ -1,53 +1,39 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Smooth scrolling for anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', e => {
-            const href = anchor.getAttribute('href');
-            if (href.startsWith('#')) {
-                e.preventDefault();
-                const target = document.querySelector(href);
-                target?.scrollIntoView({ behavior: 'smooth' });
-            }
-            const navLinks = document.getElementById('nav-links');
-            navLinks.classList.remove('active');
-            document.querySelector('.hamburger').classList.remove('active');
-        });
-    });
-}
-
-    // Mobile navigation toggle
     const hamburger = document.getElementById('hamburger');
     const navLinks = document.getElementById('nav-links');
-    hamburger.addEventListener('click', () => {
+
+    // Smooth scrolling for in-page anchor links; also closes the mobile menu
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', e => {
+            const target = document.querySelector(anchor.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+            navLinks?.classList.remove('active');
+            hamburger?.classList.remove('active');
+        });
+    });
+
+    // Mobile navigation toggle
+    hamburger?.addEventListener('click', () => {
         hamburger.classList.toggle('active');
-        navLinks.classList.toggle('active');
+        navLinks?.classList.toggle('active');
     });
 
-    // Scroll to top button
+    // Scroll-to-top button
     const scrollToTopBtn = document.getElementById('scrollToTopBtn');
-    window.addEventListener('scroll', () => {
-        if (document.documentElement.scrollTop > 300) {
-            scrollToTopBtn.style.display = 'block';
-        } else {
-            scrollToTopBtn.style.display = 'none';
-        }
-    });
-    scrollToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-}
-
-    scrollToTopBtn.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+    if (scrollToTopBtn) {
+        window.addEventListener('scroll', () => {
+            scrollToTopBtn.style.display = document.documentElement.scrollTop > 300 ? 'block' : 'none';
+        });
+        scrollToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
 
     // Background particle canvas
     const canvas = document.getElementById('backgroundCanvas');
+    if (!canvas) return;
     const ctx = canvas.getContext('2d');
-
-    function resizeCanvas() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        initParticles();
-    }
 
     class Particle {
         constructor(x, y, dx, dy, size, color) {
@@ -90,6 +76,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        initParticles();
+    }
+
     function animateParticles() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         particlesArray.forEach(particle => particle.update());
@@ -99,10 +91,4 @@ document.addEventListener('DOMContentLoaded', () => {
     resizeCanvas();
     window.addEventListener('resize', resizeCanvas);
     animateParticles();
-    window.addEventListener('resize', () => {
-        setCanvasSize();
-        initParticles();
-    });
-}
-
-document.addEventListener('DOMContentLoaded', init);
+});
