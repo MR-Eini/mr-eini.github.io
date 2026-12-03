@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Full Publications | Mohammad Reza Eini</title>
+  <title data-i18n="meta.pubsTitle">Full Publications | Mohammad Reza Eini</title>
 
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
-    rel="stylesheet"
-  />
 </head>
 
 <body>
@@ -21,18 +21,24 @@
       <div class="brand">M.R. Eini</div>
 
       <ul id="nav-links">
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#research">Research</a></li>
-        <li><a href="index.html#education">Education</a></li>
-        <li><a href="index.html#skills">Skills</a></li>
-        <li><a href="index.html#projects">Projects</a></li>
-        <li><a href="index.html#publications">Selected Publications</a></li>
-        <li><a href="publications.html">Full Publications</a></li>
-        <li><a href="index.html#teaching">Teaching</a></li>
-        <li><a href="index.html#references">References</a></li>
+        <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+        <li><a href="index.html#research" data-i18n="nav.research">Research</a></li>
+        <li><a href="index.html#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="index.html#publications" data-i18n="nav.selected">Selected Publications</a></li>
+        <li><a href="publications.html" data-i18n="nav.full">Full Publications</a></li>
+        <li><a href="index.html#teaching" data-i18n="nav.teaching">Teaching</a></li>
+        <li><a href="index.html#references" data-i18n="nav.references">References</a></li>
       </ul>
 
-      <div class="hamburger" id="hamburger">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" lang="en">EN</button>
+        <button type="button" data-lang="pl" lang="pl">PL</button>
+        <button type="button" data-lang="fa" lang="fa">فا</button>
+      </div>
+
+      <div class="hamburger" id="hamburger" aria-label="Menu">
         <div></div>
         <div></div>
         <div></div>
@@ -43,13 +49,13 @@
   <main class="container layout">
     <aside class="profile-card">
       <div class="profile-card__header">
-        <h2>Mohammad Reza Eini</h2>
-        <p>Assistant Professor, SGGW</p>
+        <h2 data-i18n="hero.name">Mohammad Reza Eini</h2>
+        <p data-i18n="fp.role">Assistant Professor, SGGW</p>
       </div>
 
       <div class="profile-card__links">
-        <a href="index.html">← Back to Homepage</a>
-        <a href="index.html#publications">Selected Publications</a>
+        <a href="index.html" data-i18n="fp.back">← Back to Homepage</a>
+        <a href="index.html#publications" data-i18n="nav.selected">Selected Publications</a>
         <a href="https://scholar.google.com/citations?user=8WN65OIAAAAJ&hl=en" target="_blank">
           Google Scholar
         </a>
@@ -65,41 +71,42 @@
     <section class="content">
       <article class="card">
         <div class="card__header">
-          <p class="eyebrow">Academic Output</p>
-          <h1>Full List of Publications</h1>
-          <p class="muted">
-            Published, accepted, and under-review research papers.
-          </p>
+          <p class="eyebrow" data-i18n="fp.eyebrow">Academic Output</p>
+          <h1 data-i18n="fp.h1">Full List of Publications</h1>
+          <p class="muted" data-i18n="fp.note">Published, accepted, and under-review research papers.</p>
         </div>
       </article>
 
       <article class="card">
-        <h2>Published and Accepted Articles</h2>
+        <h2 data-i18n="fp.published">Published and Accepted Articles</h2>
 
         <ol class="styled-list publications-list">
           <li>
             Eini, M. R., M. Piniewski, P. Braun, E. A. Chiaradia, C. Farkas, L. Honzak, P. Kassai et al. (2026).
             Retention portfolios buffer climate impacts on floods, droughts, and water quality.
             <em>Journal of Environmental Management</em>, 417, 130877.
-            <a href="https://doi.org/10.1016/j.jenvman.2026.130877" target="_blank" rel="noopener" style="color: var(--accent-2);">https://doi.org/10.1016/j.jenvman.2026.130877</a>
+            <a class="doi" href="https://doi.org/10.1016/j.jenvman.2026.130877" target="_blank" rel="noopener">https://doi.org/10.1016/j.jenvman.2026.130877</a>
           </li>
 
           <li>
             Eini, M. R., Müller, B., & Strauch, M. (2026).
             From fixed calendars to dynamic triggers: climate-responsive field management with SWAT+ decision tables.
-            <em>Journal of Hydrology</em>, 10.1016/j.jhydrol.2026.135767
+            <em>Journal of Hydrology</em>.
+            <a class="doi" href="https://doi.org/10.1016/j.jhydrol.2026.135767" target="_blank" rel="noopener">https://doi.org/10.1016/j.jhydrol.2026.135767</a>
           </li>
 
           <li>
             Eini, M. R., Conradt, T., & Piniewski, M. (2026). 
             Sequential hybridization enhances the reliability of a statistical crop yield model–exemplified by wheat and sugar beet yields in the provinces of Poland.
             <em>Theoretical and Applied Climatology</em>, 157(6), 386.
+            <a class="doi" href="https://doi.org/10.1007/s00704-026-06322-8" target="_blank" rel="noopener">https://doi.org/10.1007/s00704-026-06322-8</a>
           </li>
           
           <li>
             Eini, M. R., Salmani, H., Ghezelayagh, P., Nodeh, M., & Piniewski, M. (2026).
             Rising heavy precipitation extremes in Central European river basins under a high emission scenario.
             <em>Scientific Reports</em>.
+            <a class="doi" href="https://doi.org/10.1038/s41598-026-45624-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-026-45624-9</a>
           </li>
 
           <li>
@@ -107,12 +114,14 @@
             Chiaradia, E. A., Eichenberger, J., Eini, M. R., Farkas, C., Forio, M. A., et al. (2026).
             Enhanced crop calibration for SWAT+: evaluating water, sediment and nutrient impacts across ten European catchments.
             <em>Environmental Modelling & Software</em>, 196, 106794.
+            <a class="doi" href="https://doi.org/10.1016/j.envsoft.2025.106794" target="_blank" rel="noopener">https://doi.org/10.1016/j.envsoft.2025.106794</a>
           </li>
 
           <li>
             Delavar, M., Morid, S., Zaghiyan, M. R., & Eini, M. R. (2025).
             Climate change and intensified irrigation as drivers of water imbalance in a large dry basin with two vanishing lakes in Iran.
             <em>Environment, Development and Sustainability</em>.
+            <a class="doi" href="https://doi.org/10.1007/s10668-025-06867-0" target="_blank" rel="noopener">https://doi.org/10.1007/s10668-025-06867-0</a>
           </li>
 
           <li>
@@ -121,12 +130,14 @@
             An ensemble multi-model approach for long-term river flow forecasting in managed basins of the Middle East:
             Insights from the Karkheh River Basin.
             <em>Journal of Hydrology</em>, 132846.
+            <a class="doi" href="https://doi.org/10.1016/j.jhydrol.2025.132846" target="_blank" rel="noopener">https://doi.org/10.1016/j.jhydrol.2025.132846</a>
           </li>
 
           <li>
             Tomczyk, A. M., Piniewski, M., & Eini, M. R. (2025).
             Past and future changes in maximum air temperature and cold days in winter in Poland.
             <em>Acta Geophysica</em>.
+            <a class="doi" href="https://doi.org/10.1007/s11600-025-01538-0" target="_blank" rel="noopener">https://doi.org/10.1007/s11600-025-01538-0</a>
           </li>
 
           <li>
@@ -134,6 +145,7 @@
             Assessing carbon accumulation through peat vertical displacement:
             The influence of climate and land use across diverse peatland characteristics.
             <em>Science of The Total Environment</em>, 958, 178132.
+            <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2024.178132" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2024.178132</a>
           </li>
 
           <li>
@@ -141,6 +153,7 @@
             Diverging projections of future droughts in high-end climate scenarios for different potential evapotranspiration methods:
             A national-scale assessment for Poland.
             <em>International Journal of Climatology</em>, 44(16), 5902–5917.
+            <a class="doi" href="https://doi.org/10.1002/joc.8674" target="_blank" rel="noopener">https://doi.org/10.1002/joc.8674</a>
           </li>
 
           <li>
@@ -148,6 +161,7 @@
             Analyzing the impact of climatic conditions on rainfed wheat yield in northwest Iran:
             A parametric and nonparametric approach.
             <em>Journal of Water and Climate Change</em>.
+            <a class="doi" href="https://doi.org/10.2166/wcc.2024.519" target="_blank" rel="noopener">https://doi.org/10.2166/wcc.2024.519</a>
           </li>
 
           <li>
@@ -156,6 +170,7 @@
             Developing a remote-sensing-based indicator for peat soil vertical displacement:
             A case study in the Biebrza Valley, Poland.
             <em>Ecological Indicators</em>, 166, 112305.
+            <a class="doi" href="https://doi.org/10.1016/j.ecolind.2024.112305" target="_blank" rel="noopener">https://doi.org/10.1016/j.ecolind.2024.112305</a>
           </li>
 
           <li>
@@ -163,24 +178,28 @@
             Assessing the effectiveness of water-saving plans at the farm and basin level using agrohydrological modeling
             and water-accounting approaches.
             <em>Journal of Irrigation and Drainage Engineering</em>, 150(4), 04024009.
+            <a class="doi" href="https://doi.org/10.1061/jidedh.ireng-10110" target="_blank" rel="noopener">https://doi.org/10.1061/jidedh.ireng-10110</a>
           </li>
 
           <li>
             Eini, M. R., Rahmati Ziveh, A., Salmani, H., Mujahid, S., Ghezelayagh, P., & Piniewski, M. (2023).
             Detecting drought events over a region in Central Europe using a regional and two satellite-based precipitation datasets.
             <em>Agricultural and Forest Meteorology</em>, 342, 109733.
+            <a class="doi" href="https://doi.org/10.1016/j.agrformet.2023.109733" target="_blank" rel="noopener">https://doi.org/10.1016/j.agrformet.2023.109733</a>
           </li>
 
           <li>
             Eini, M. R., Najminejad, F., & Piniewski, M. (2023).
             Direct and indirect simulating and projecting hydrological drought using a supervised machine learning method.
             <em>Science of The Total Environment</em>, 165523.
+            <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2023.165523" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2023.165523</a>
           </li>
 
           <li>
             Szyga-Pluta, K., Tomczyk, A. M., Piniewski, M., & Eini, M. R. (2023).
             Past and future changes in the start, end, and duration of the growing season in Poland.
             <em>Acta Geophysica</em>.
+            <a class="doi" href="https://doi.org/10.1007/s11600-023-01117-1" target="_blank" rel="noopener">https://doi.org/10.1007/s11600-023-01117-1</a>
           </li>
 
           <li>
@@ -188,30 +207,35 @@
             Satellite-based soil moisture could enhance the reliability of agro-hydrological modeling
             in large transboundary river basins.
             <em>Science of The Total Environment</em>, 162396.
+            <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2023.162396" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2023.162396</a>
           </li>
 
           <li>
             Salmani, H., Javadi, S., Eini, M. R., & Golmohammadi, G. (2023).
             Compilation simulation of surface water and groundwater resources using the SWAT-MODFLOW model for a karstic basin.
             <em>Hydrogeology Journal</em>.
+            <a class="doi" href="https://doi.org/10.1007/s10040-023-02620-x" target="_blank" rel="noopener">https://doi.org/10.1007/s10040-023-02620-x</a>
           </li>
 
           <li>
             Eini, M. R., Motehayeri, S. M. S., Rahmati, A., & Piniewski, M. (2023).
             Evaluation of the accuracy of satellite-based rainfed wheat yield dataset over an area with complex geography.
             <em>Journal of Arid Environments</em>, 212, 104963.
+            <a class="doi" href="https://doi.org/10.1016/j.jaridenv.2023.104963" target="_blank" rel="noopener">https://doi.org/10.1016/j.jaridenv.2023.104963</a>
           </li>
 
           <li>
             Eini, M. R., Salmani, H., & Piniewski, M. (2023).
             Comparison of process-based and statistical approaches for simulation and projections of rainfed crop yields.
             <em>Agricultural Water Management</em>, 277, 108107.
+            <a class="doi" href="https://doi.org/10.1016/j.agwat.2022.108107" target="_blank" rel="noopener">https://doi.org/10.1016/j.agwat.2022.108107</a>
           </li>
 
           <li>
             Piniewski, M., Eini, M. R., Chattopadhyay, S., Okruszko, T., & Kundzewicz, Z. W. (2022).
             Is there a coherence in observed and projected changes in riverine low flow indices across Central Europe?
             <em>Earth-Science Reviews</em>, 104187.
+            <a class="doi" href="https://doi.org/10.1016/j.earscirev.2022.104187" target="_blank" rel="noopener">https://doi.org/10.1016/j.earscirev.2022.104187</a>
           </li>
 
           <li>
@@ -219,6 +243,7 @@
             Detecting characteristics of extreme precipitation events using regional and satellite-based precipitation gridded datasets
             over a region in Central Europe.
             <em>Science of The Total Environment</em>, 158497.
+            <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2022.158497" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2022.158497</a>
           </li>
 
           <li>
@@ -226,6 +251,7 @@
             Nourmohammadi, F., & Motamedi, A. (2022).
             Model-based water accounting for integrated assessment of water resources systems at the basin scale.
             <em>Science of The Total Environment</em>, 830, 154810.
+            <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2022.154810" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2022.154810</a>
           </li>
 
           <li>
@@ -233,24 +259,28 @@
             Hydrological application and accuracy evaluation of PERSIANN satellite-based precipitation estimates
             over a humid continental climate catchment.
             <em>Journal of Hydrology: Regional Studies</em>, 41, 101109.
+            <a class="doi" href="https://doi.org/10.1016/j.ejrh.2022.101109" target="_blank" rel="noopener">https://doi.org/10.1016/j.ejrh.2022.101109</a>
           </li>
 
           <li>
             Tomczyk, A. M., Piniewski, M., Eini, M. R., & Bednorz, E. (2022).
             Projections of changes in maximum air temperature and hot days in Poland.
             <em>International Journal of Climatology</em>, 42(10), 5242–5254.
+            <a class="doi" href="https://doi.org/10.1002/joc.7530" target="_blank" rel="noopener">https://doi.org/10.1002/joc.7530</a>
           </li>
 
           <li>
             Eini, M. R., Olyaei, M. A., Kamyab, T., Teymoori, J., Brocca, L., & Piniewski, M. (2021).
             Evaluating three non-gauge-corrected satellite precipitation estimates by a regional gauge interpolated dataset over Iran.
             <em>Journal of Hydrology: Regional Studies</em>, 38, 100942.
+            <a class="doi" href="https://doi.org/10.1016/j.ejrh.2021.100942" target="_blank" rel="noopener">https://doi.org/10.1016/j.ejrh.2021.100942</a>
           </li>
 
           <li>
             Eini, M. R., Javadi, S., Hashemy Shahdany, M., & Kisi, O. (2020).
             Comprehensive assessment and scenario simulation for future of the hydrological processes in Dez River Basin, Iran.
             <em>Water Supply</em>.
+            <a class="doi" href="https://doi.org/10.2166/ws.2020.363" target="_blank" rel="noopener">https://doi.org/10.2166/ws.2020.363</a>
           </li>
 
           <li>
@@ -258,18 +288,21 @@
             Development of alternative SWAT-based models for simulating water budget components and streamflow
             for a karstic-influenced watershed.
             <em>Catena</em>, 195, 104801.
+            <a class="doi" href="https://doi.org/10.1016/j.catena.2020.104801" target="_blank" rel="noopener">https://doi.org/10.1016/j.catena.2020.104801</a>
           </li>
 
           <li>
             Eini, M. R., Javadi, S., Delavar, M., Monteiro, J. A. F., & Darand, M. (2019).
             High accuracy of precipitation reanalyses resulted in good river discharge simulations in a semi-arid basin.
             <em>Ecological Engineering</em>, 131, 107–119.
+            <a class="doi" href="https://doi.org/10.1016/j.ecoleng.2019.03.005" target="_blank" rel="noopener">https://doi.org/10.1016/j.ecoleng.2019.03.005</a>
           </li>
 
           <li>
             Eini, M. R. (2019).
             Discussion of “Intra- and interannual streamflow variations of Wardha watershed under changing climate”.
             <em>ISH Journal of Hydraulic Engineering</em>.
+            <a class="doi" href="https://doi.org/10.1080/09715010.2018.1473057" target="_blank" rel="noopener">https://doi.org/10.1080/09715010.2018.1473057</a>
           </li>
 
           <li>
@@ -301,7 +334,7 @@
       </article>
 
       <article class="card">
-        <h2>Manuscripts Under Review</h2>
+        <h2 data-i18n="fp.review">Manuscripts Under Review</h2>
 
         <ol class="styled-list">
           <li>
@@ -318,15 +351,16 @@
     </section>
   </main>
 
-  <button id="scrollToTopBtn">↑</button>
+  <button id="scrollToTopBtn" title="Go to top">↑</button>
 
   <footer>
     <div class="footer-content">
-      <p>© 2026 Mohammad Reza Eini</p>
-      <a href="index.html">Homepage</a>
+      <p>© 2026 <span data-i18n="hero.name">Mohammad Reza Eini</span></p>
+      <a href="index.html" data-i18n="fp.home">Homepage</a>
     </div>
   </footer>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

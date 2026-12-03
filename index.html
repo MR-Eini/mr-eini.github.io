@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammad Reza Eini - Hydrology | Environmental Engineering</title>
+    <title data-i18n="meta.title">Mohammad Reza Eini - Hydrology | Environmental Engineering</title>
 
     <meta name="description" content="Mohammad Reza Eini - Assistant Professor in Environmental Engineering specializing in Hydrology, Water Resources, SWAT, and Climate Change Research. Explore research, publications, and projects.">
     <meta name="keywords" content="Mohammad Reza Eini, Hydrology, Environmental Engineering, Climate Change, Water Resources, Research, Publications">
@@ -21,7 +21,9 @@
     <meta name="twitter:image" content="https://i1.rgstatic.net/ii/profile.image/11431282004728828-1773566202842_Q128/Mohammad-Reza-Eini.jpg">
 
     <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
 </head>
@@ -31,25 +33,25 @@
     <header class="hero">
         <div class="hero__content container">
             <div class="hero__text">
-                <p class="eyebrow">Hydrology &amp; Climate Resilience</p>
-                <h1>Mohammad Reza Eini</h1>
-                <p class="subtitle">Assistant Professor, PhD Environmental Engineering | Warsaw University of Life Sciences</p>
+                <p class="eyebrow" data-i18n="hero.eyebrow">Hydrology &amp; Climate Resilience</p>
+                <h1 data-i18n="hero.name">Mohammad Reza Eini</h1>
+                <p class="subtitle" data-i18n="hero.subtitle">Assistant Professor, PhD Environmental Engineering | Warsaw University of Life Sciences</p>
                 <div class="hero__actions">
-                    <a class="btn primary" href="mailto:hydmre@gmail.com"><i class="fa-solid fa-envelope"></i> Contact</a>
-                    <a class="btn ghost" href="https://sggwpl-my.sharepoint.com/:w:/g/personal/p101727_sggw_edu_pl/ERVvOHQ2-XRPl_9ZLTvmwWQBLhzzEaw9GEcHGNCmbTCIkA?e=wQQIOg" target="_blank" rel="noopener">Download CV</a>
+                    <a class="btn primary" href="mailto:hydmre@gmail.com"><i class="fa-solid fa-envelope"></i> <span data-i18n="hero.contact">Contact</span></a>
+                    <a class="btn ghost" href="https://sggwpl-my.sharepoint.com/:w:/g/personal/p101727_sggw_edu_pl/ERVvOHQ2-XRPl_9ZLTvmwWQBLhzzEaw9GEcHGNCmbTCIkA?e=wQQIOg" target="_blank" rel="noopener" data-i18n="hero.cv">Download CV</a>
                 </div>
                 <div class="hero__highlights">
-                    <div class="chip"><i class="fa-solid fa-earth-europe"></i> Climate adaptation modeling</div>
-                    <div class="chip"><i class="fa-solid fa-water"></i> SWAT &amp; SWAT+ &amp; Hydrological Modeling</div>
-                    <div class="chip"><i class="fa-solid fa-water"></i> Large-scale Hydrological Modeling</div>
-                    <div class="chip"><i class="fa-solid fa-water"></i> Satellite-based hydrology assessments</div>
-                    <div class="chip"><i class="fa-solid fa-satellite"></i> Remote sensing &amp; AI</div>
+                    <div class="chip"><i class="fa-solid fa-earth-europe"></i> <span data-i18n="chip.1">Climate adaptation modeling</span></div>
+                    <div class="chip"><i class="fa-solid fa-water"></i> <span data-i18n="chip.2">SWAT &amp; SWAT+ &amp; Hydrological Modeling</span></div>
+                    <div class="chip"><i class="fa-solid fa-water"></i> <span data-i18n="chip.3">Large-scale Hydrological Modeling</span></div>
+                    <div class="chip"><i class="fa-solid fa-water"></i> <span data-i18n="chip.4">Satellite-based hydrology assessments</span></div>
+                    <div class="chip"><i class="fa-solid fa-satellite"></i> <span data-i18n="chip.5">Remote sensing &amp; AI</span></div>
                 </div>
             </div>
             <div class="hero__portrait">
                 <div class="portrait-card">
-                    <img src="https://raw.githubusercontent.com/MR-Eini/mr-eini.github.io/refs/heads/main/Image_.png" alt="Mohammad Reza Eini portrait">
-                    <div class="badge">SGGW - Warsaw, Poland</div>
+                    <img src="Image_.png" alt="Mohammad Reza Eini portrait" width="896" height="1115">
+                    <div class="badge" data-i18n="hero.badge">SGGW - Warsaw, Poland</div>
                 </div>
             </div>
         </div>
@@ -58,22 +60,27 @@
     <nav class="navbar">
         <div class="container nav-wrapper">
             <div class="brand">M.R. Eini</div>
-            <div class="hamburger" id="hamburger">
+            <div class="hamburger" id="hamburger" aria-label="Menu">
                 <div></div>
                 <div></div>
                 <div></div>
             </div>
             <ul id="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#research">Research</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#publications">Selected Publications</a></li>
-                <li><a href="publications.html">Full Publications</a></li>
-                <li><a href="#teaching">Teaching</a></li>
-                <li><a href="#references">References</a></li>
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#research" data-i18n="nav.research">Research</a></li>
+                <li><a href="#education" data-i18n="nav.education">Education</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#publications" data-i18n="nav.selected">Selected Publications</a></li>
+                <li><a href="publications.html" data-i18n="nav.full">Full Publications</a></li>
+                <li><a href="#teaching" data-i18n="nav.teaching">Teaching</a></li>
+                <li><a href="#references" data-i18n="nav.references">References</a></li>
             </ul>
+            <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" data-lang="en" lang="en">EN</button>
+                <button type="button" data-lang="pl" lang="pl">PL</button>
+                <button type="button" data-lang="fa" lang="fa">فا</button>
+            </div>
         </div>
     </nav>
     <div class="navbar-overlay"></div>
@@ -81,13 +88,13 @@
     <div class="layout container">
         <aside class="profile-card">
             <div class="profile-card__header">
-                <h2>Profile</h2>
-                <p>Integrating process-based modeling, remote sensing, and data-driven methods to safeguard water resources.</p>
+                <h2 data-i18n="profile.title">Profile</h2>
+                <p data-i18n="profile.desc">Integrating process-based modeling, remote sensing, and data-driven methods to safeguard water resources.</p>
             </div>
             <div class="profile-card__details">
-                <div class="detail"><i class="fa-solid fa-building-columns"></i> SGGW Institute of Environmental Engineering</div>
-                <div class="detail"><i class="fa-solid fa-location-dot"></i> Warsaw, Poland</div>
-                <div class="detail"><i class="fa-solid fa-award"></i> PhD with distinction</div>
+                <div class="detail"><i class="fa-solid fa-building-columns"></i> <span data-i18n="profile.inst">SGGW Institute of Environmental Engineering</span></div>
+                <div class="detail"><i class="fa-solid fa-location-dot"></i> <span data-i18n="profile.city">Warsaw, Poland</span></div>
+                <div class="detail"><i class="fa-solid fa-award"></i> <span data-i18n="profile.phd">PhD with distinction</span></div>
             </div>
             <div class="profile-card__links">
                 <a href="https://www.researchgate.net/profile/Mohammad_Reza_Eini" target="_blank" rel="noopener"><i class="fab fa-researchgate"></i> ResearchGate</a>
@@ -98,87 +105,84 @@
                 <a href="https://github.com/MR-Eini/" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
             </div>
             <div class="profile-card__cta">
-                <p>Latest CV</p>
-                <a class="btn full" href="https://sggwpl-my.sharepoint.com/:w:/g/personal/p101727_sggw_edu_pl/ERVvOHQ2-XRPl_9ZLTvmwWQBLhzzEaw9GEcHGNCmbTCIkA?e=wQQIOg" target="_blank" rel="noopener">View &amp; Download</a>
+                <p data-i18n="profile.cvLabel">Latest CV</p>
+                <a class="btn full" href="https://sggwpl-my.sharepoint.com/:w:/g/personal/p101727_sggw_edu_pl/ERVvOHQ2-XRPl_9ZLTvmwWQBLhzzEaw9GEcHGNCmbTCIkA?e=wQQIOg" target="_blank" rel="noopener" data-i18n="profile.cvBtn">View &amp; Download</a>
             </div>
         </aside>
 
         <main class="content">
             <section id="about" class="card">
                 <div class="card__header">
-                    <p class="eyebrow">Overview</p>
-                    <h2>About Me</h2>
+                    <p class="eyebrow" data-i18n="about.eyebrow">Overview</p>
+                    <h2 data-i18n="about.title">About Me</h2>
                 </div>
-                      <p>
-                        I am Dr. Mohammad Reza Eini, an Assistant Professor at the Warsaw University of Life Sciences
-                        (SGGW), specializing in Environmental Engineering and Water Resources. My career is dedicated
-                        to advancing global water security and planetary health under changing climatic conditions.
-                        My academic background includes a B.S. from the University of Tabriz, an M.Sc. from the
-                        University of Tehran, and a PhD with distinction from SGGW, providing a strong multidisciplinary
-                        foundation in hydrology, climate science, and advanced environmental modelling.
-                      </p>
-                    
-                      <p>
-                        My research focuses on advancing climate-resilient water, agriculture, and ecosystem modelling
-                        through the integration of process-based hydrological models, agro-hydrological simulations,
-                        remote sensing, and AI/data-driven methods. I am particularly interested in improving the
-                        reliability of models such as SWAT, SWAT+, and SWAT-MODFLOW for assessing climate-change
-                        impacts on streamflow, drought, crop yield, soil moisture, water storage, nutrient transport,
-                        and ecosystem services across agricultural and transboundary river basins.
-                      </p>
-                    
-                      <p>
-                        A central theme of my work is the development of hybrid modelling frameworks that combine
-                        physically based representations of hydrological and agricultural processes with machine learning,
-                        satellite observations, and climate projections. My recent research has expanded toward dynamic
-                        agricultural management under climate change, large-scale water-quality assessment,
-                        nutrient-load reduction, nature-based solutions, peatland dynamics, and water accounting for
-                        sustainable basin management.
-                      </p>
-                    
-                      <p>
-                        Through international collaborations/fellowships with institutions such as PIK, UFZ, IRPI-CNR, and the
-                        Free University of Berlin, my research aims to support evidence-based decision-making for
-                        climate adaptation, sustainable water resources management, agricultural resilience, and
-                        planetary health.
-                      </p>                  
+                <p data-i18n="about.p1">
+                    I am Dr. Mohammad Reza Eini, an Assistant Professor at the Warsaw University of Life Sciences
+                    (SGGW), specializing in Environmental Engineering and Water Resources. My career is dedicated
+                    to advancing global water security and planetary health under changing climatic conditions.
+                    My academic background includes a B.S. from the University of Tabriz, an M.Sc. from the
+                    University of Tehran, and a PhD with distinction from SGGW, providing a strong multidisciplinary
+                    foundation in hydrology, climate science, and advanced environmental modelling.
+                </p>
+                <p data-i18n="about.p2">
+                    My research focuses on advancing climate-resilient water, agriculture, and ecosystem modelling
+                    through the integration of process-based hydrological models, agro-hydrological simulations,
+                    remote sensing, and AI/data-driven methods. I am particularly interested in improving the
+                    reliability of models such as SWAT, SWAT+, and SWAT-MODFLOW for assessing climate-change
+                    impacts on streamflow, drought, crop yield, soil moisture, water storage, nutrient transport,
+                    and ecosystem services across agricultural and transboundary river basins.
+                </p>
+                <p data-i18n="about.p3">
+                    A central theme of my work is the development of hybrid modelling frameworks that combine
+                    physically based representations of hydrological and agricultural processes with machine learning,
+                    satellite observations, and climate projections. My recent research has expanded toward dynamic
+                    agricultural management under climate change, large-scale water-quality assessment,
+                    nutrient-load reduction, nature-based solutions, peatland dynamics, and water accounting for
+                    sustainable basin management.
+                </p>
+                <p data-i18n="about.p4">
+                    Through international collaborations/fellowships with institutions such as PIK, UFZ, IRPI-CNR, and the
+                    Free University of Berlin, my research aims to support evidence-based decision-making for
+                    climate adaptation, sustainable water resources management, agricultural resilience, and
+                    planetary health.
+                </p>
             </section>
 
             <section id="research" class="card">
                 <div class="card__header">
-                    <p class="eyebrow">Focus Areas</p>
-                    <h2>Research Interests</h2>
+                    <p class="eyebrow" data-i18n="research.eyebrow">Focus Areas</p>
+                    <h2 data-i18n="research.title">Research Interests</h2>
                 </div>
                 <div class="pill-list">
-                    <span class="pill">Advanced hydrological modeling</span>
-                    <span class="pill">Machine learning &amp; data-driven models</span>
-                    <span class="pill">Climate change impacts &amp; adaptation</span>
-                    <span class="pill">Remote sensing &amp; big-data analytics</span>
-                    <span class="pill">Water governance &amp; policy engagement</span>
+                    <span class="pill" data-i18n="pill.1">Advanced hydrological modeling</span>
+                    <span class="pill" data-i18n="pill.2">Machine learning &amp; data-driven models</span>
+                    <span class="pill" data-i18n="pill.3">Climate change impacts &amp; adaptation</span>
+                    <span class="pill" data-i18n="pill.4">Remote sensing &amp; big-data analytics</span>
+                    <span class="pill" data-i18n="pill.5">Water governance &amp; policy engagement</span>
                 </div>
                 <div class="grid two-cols">
                     <div>
-                        <h3>Process-Based &amp; AI Models</h3>
+                        <h3 data-i18n="r.h1">Process-Based &amp; AI Models</h3>
                         <ul class="styled-list">
-                            <li>Watershed simulations with SWAT &amp; SWAT-MODFLOW, emphasizing karstic and peatland hydrology.</li>
-                            <li>AI methods (ANN, SVM) fused with satellite data for drought and flood prediction.</li>
+                            <li data-i18n="r.l1">Watershed simulations with SWAT &amp; SWAT-MODFLOW, emphasizing karstic and peatland hydrology.</li>
+                            <li data-i18n="r.l2">AI methods (ANN, SVM) fused with satellite data for drought and flood prediction.</li>
                         </ul>
-                        <h3>Climate Adaptation</h3>
+                        <h3 data-i18n="r.h2">Climate Adaptation</h3>
                         <ul class="styled-list">
-                            <li>Assessing extreme events and their influence on water availability and crop productivity.</li>
-                            <li>Scenario-building to guide adaptive management and risk reduction.</li>
+                            <li data-i18n="r.l3">Assessing extreme events and their influence on water availability and crop productivity.</li>
+                            <li data-i18n="r.l4">Scenario-building to guide adaptive management and risk reduction.</li>
                         </ul>
                     </div>
                     <div>
-                        <h3>Water Management</h3>
+                        <h3 data-i18n="r.h3">Water Management</h3>
                         <ul class="styled-list">
-                            <li>Basin-scale water accounting and policy frameworks for sustainable allocation.</li>
-                            <li>Socio-economic lenses on rural livelihoods, ecosystem services, and food security.</li>
+                            <li data-i18n="r.l5">Basin-scale water accounting and policy frameworks for sustainable allocation.</li>
+                            <li data-i18n="r.l6">Socio-economic lenses on rural livelihoods, ecosystem services, and food security.</li>
                         </ul>
-                        <h3>Remote Sensing &amp; Policy</h3>
+                        <h3 data-i18n="r.h4">Remote Sensing &amp; Policy</h3>
                         <ul class="styled-list">
-                            <li>Satellite precipitation, soil moisture, and evapotranspiration to refine water balance estimates.</li>
-                            <li>Co-designing science-based tools with stakeholders for climate adaptation.</li>
+                            <li data-i18n="r.l7">Satellite precipitation, soil moisture, and evapotranspiration to refine water balance estimates.</li>
+                            <li data-i18n="r.l8">Co-designing science-based tools with stakeholders for climate adaptation.</li>
                         </ul>
                     </div>
                 </div>
@@ -186,31 +190,31 @@
 
             <section id="education" class="card">
                 <div class="card__header">
-                    <p class="eyebrow">Academic Path</p>
-                    <h2>Education</h2>
+                    <p class="eyebrow" data-i18n="edu.eyebrow">Academic Path</p>
+                    <h2 data-i18n="edu.title">Education</h2>
                 </div>
                 <ul class="timeline">
                     <li>
                         <div class="timeline__dot"></div>
                         <div class="timeline__content">
-                            <h3>PhD (with distinction) Environmental Engineering, Mining, and Energy</h3>
-                            <p>Warsaw University of Life Sciences – SGGW (Oct. 2020 - Sep. 2024)</p>
-                            <p class="muted">Thesis: Enhancing the accuracy of process-based and data-driven models for predicting drought.</p>
+                            <h3 data-i18n="edu.phd.title">PhD (with distinction) Environmental Engineering, Mining, and Energy</h3>
+                            <p data-i18n="edu.phd.where">Warsaw University of Life Sciences – SGGW (Oct. 2020 - Sep. 2024)</p>
+                            <p class="muted" data-i18n="edu.phd.thesis">Thesis: Enhancing the accuracy of process-based and data-driven models for predicting drought.</p>
                         </div>
                     </li>
                     <li>
                         <div class="timeline__dot"></div>
                         <div class="timeline__content">
-                            <h3>M.Sc. Water Resources Engineering</h3>
-                            <p>University of Tehran - College of Aburaihan (Oct. 2015 - Sep. 2017)</p>
-                            <p class="muted">Thesis: Development of comprehensive karstic watershed model to estimate water balance components.</p>
+                            <h3 data-i18n="edu.msc.title">M.Sc. Water Resources Engineering</h3>
+                            <p data-i18n="edu.msc.where">University of Tehran - College of Aburaihan (Oct. 2015 - Sep. 2017)</p>
+                            <p class="muted" data-i18n="edu.msc.thesis">Thesis: Development of comprehensive karstic watershed model to estimate water balance components.</p>
                         </div>
                     </li>
                     <li>
                         <div class="timeline__dot"></div>
                         <div class="timeline__content">
-                            <h3>B.Sc. Water Engineering</h3>
-                            <p>University of Tabriz (Oct. 2011 - Jun. 2015)</p>
+                            <h3 data-i18n="edu.bsc.title">B.Sc. Water Engineering</h3>
+                            <p data-i18n="edu.bsc.where">University of Tabriz (Oct. 2011 - Jun. 2015)</p>
                         </div>
                     </li>
                 </ul>
@@ -218,50 +222,50 @@
 
             <section id="skills" class="card">
                 <div class="card__header">
-                    <p class="eyebrow">Toolbox</p>
-                    <h2>Technical Skills</h2>
+                    <p class="eyebrow" data-i18n="skills.eyebrow">Toolbox</p>
+                    <h2 data-i18n="skills.title">Technical Skills</h2>
                 </div>
                 <div class="skills-grid">
-                    <div class="skill"><h3>Modeling</h3><p>Process-based &amp; data-driven hydrological models</p></div>
-                    <div class="skill"><h3>Computing</h3><p>R, Fortran, Python</p></div>
-                    <div class="skill"><h3>Applications</h3><p>ArcGIS, QGIS</p></div>
-                    <div class="skill"><h3>Scientific Writing</h3><p>Peer-reviewed papers &amp; research projects</p></div>
-                    <div class="skill"><h3>Data</h3><p>Curating, cleaning, and managing complex datasets</p></div>
+                    <div class="skill"><h3 data-i18n="s1.h">Modeling</h3><p data-i18n="s1.p">Process-based &amp; data-driven hydrological models</p></div>
+                    <div class="skill"><h3 data-i18n="s2.h">Computing</h3><p>R, Fortran, Python</p></div>
+                    <div class="skill"><h3 data-i18n="s3.h">Applications</h3><p>ArcGIS, QGIS</p></div>
+                    <div class="skill"><h3 data-i18n="s4.h">Scientific Writing</h3><p data-i18n="s4.p">Peer-reviewed papers &amp; research projects</p></div>
+                    <div class="skill"><h3 data-i18n="s5.h">Data</h3><p data-i18n="s5.p">Curating, cleaning, and managing complex datasets</p></div>
                 </div>
             </section>
 
             <section id="fellowships" class="card">
                 <div class="card__header">
-                    <p class="eyebrow">Global Work</p>
-                    <h2>Fellowships</h2>
+                    <p class="eyebrow" data-i18n="fel.eyebrow">Global Work</p>
+                    <h2 data-i18n="fel.title">Fellowships</h2>
                 </div>
                 <ul class="styled-list">
-                    <li>Research Institute for Geo-Hydrological Protection, IRPI-CNR Perugia, Italy (Spring/Summer 2022)</li>
-                    <li>Potsdam Institute for Climate Impact Research – PIK, Potsdam, Germany (Spring/Summer 2023)</li>
-                    <li>Free University of Berlin - FUB, Berlin, Germany (Summer 2025)</li>
-                    <li>Helmholtz Centre for Environmental Research – UFZ, Leipzig, Germany (Fall 2023 - Fall 2025)</li>
+                    <li data-i18n="fel.1">Research Institute for Geo-Hydrological Protection, IRPI-CNR Perugia, Italy (Spring/Summer 2022)</li>
+                    <li data-i18n="fel.2">Potsdam Institute for Climate Impact Research – PIK, Potsdam, Germany (Spring/Summer 2023)</li>
+                    <li data-i18n="fel.3">Free University of Berlin - FUB, Berlin, Germany (Summer 2025)</li>
+                    <li data-i18n="fel.4">Helmholtz Centre for Environmental Research – UFZ, Leipzig, Germany (Fall 2023 - Fall 2025)</li>
                 </ul>
             </section>
 
             <section id="projects" class="card">
                 <div class="card__header">
-                    <p class="eyebrow">Impact in Motion</p>
-                    <h2>Projects</h2>
+                    <p class="eyebrow" data-i18n="proj.eyebrow">Impact in Motion</p>
+                    <h2 data-i18n="proj.title">Projects</h2>
                 </div>
                 <div class="grid two-cols">
                     <div>
-                        <h3>Current</h3>
+                        <h3 data-i18n="proj.current">Current</h3>
                         <ul class="styled-list">
-                            <li>NORDBALT-ECOSAFE: Nutrient load reduction within safe ecological boundaries for the Nordic-Baltic region – Horizon Europe <a href="https://cordis.europa.eu/project/id/101060020" target="_blank" rel="noopener">Project link</a></li>
-                            <li>Integrated water management in Lithuania (LIFE22-IPE-LT-LIFE SIP Vanduo) – CINEA <a href="https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE22-IPE-LT-LIFE-SIP-Vanduo-101104645/integrated-water-management-in-lithuania" target="_blank" rel="noopener">Project link</a></li>
-                            <li>Adaptive Water Accounting for Sustainable Management of Central European Transboundary River Basins (AWA)</li>
-                            <li>DryAPS: Hybrid modeling with AI, process-based models, and satellites</li>
+                            <li><span data-i18n="proj.1">NORDBALT-ECOSAFE: Nutrient load reduction within safe ecological boundaries for the Nordic-Baltic region – Horizon Europe</span> <a href="https://cordis.europa.eu/project/id/101060020" target="_blank" rel="noopener" data-i18n="proj.link">Project link</a></li>
+                            <li><span data-i18n="proj.2">Integrated water management in Lithuania (LIFE22-IPE-LT-LIFE SIP Vanduo) – CINEA</span> <a href="https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE22-IPE-LT-LIFE-SIP-Vanduo-101104645/integrated-water-management-in-lithuania" target="_blank" rel="noopener" data-i18n="proj.link">Project link</a></li>
+                            <li data-i18n="proj.3">Adaptive Water Accounting for Sustainable Management of Central European Transboundary River Basins (AWA)</li>
+                            <li data-i18n="proj.4">DryAPS: Hybrid modeling with AI, process-based models, and satellites</li>
                         </ul>
                     </div>
                     <div>
-                        <h3>Previous</h3>
+                        <h3 data-i18n="proj.previous">Previous</h3>
                         <ul class="styled-list">
-                            <li>Integrated modeling of hydrological and agricultural aspects of droughts in the Odra River Basin under a changing climate (2020-2024)</li>
+                            <li data-i18n="proj.5">Integrated modeling of hydrological and agricultural aspects of droughts in the Odra River Basin under a changing climate (2020-2024)</li>
                         </ul>
                     </div>
                 </div>
@@ -269,62 +273,58 @@
 
             <section id="teaching" class="card">
                 <div class="card__header">
-                    <p class="eyebrow">Mentorship</p>
-                    <h2>Teaching Experience</h2>
+                    <p class="eyebrow" data-i18n="teach.eyebrow">Mentorship</p>
+                    <h2 data-i18n="teach.title">Teaching Experience</h2>
                 </div>
                 <ul class="styled-list">
-                    <li><strong>Warsaw University of Life Sciences</strong> (2020-present): Climate Change and Water Resources; Urban Hydrological Modeling; Data Science Methods; Hydrological Modeling</li>
-                    <li><strong>Ale-Taha University, Tehran, Iran</strong> (2017-2020): Advanced Engineering Hydrology, Mathematical Models in Hydrology, Groundwater Hydrology, Applied Hydrology</li>
+                    <li data-i18n="teach.1"><strong>Warsaw University of Life Sciences</strong> (2020-present): Climate Change and Water Resources; Urban Hydrological Modeling; Data Science Methods; Hydrological Modeling</li>
+                    <li data-i18n="teach.2"><strong>Ale-Taha University, Tehran, Iran</strong> (2017-2020): Advanced Engineering Hydrology, Mathematical Models in Hydrology, Groundwater Hydrology, Applied Hydrology</li>
                 </ul>
             </section>
 
-                    <section id="publications" class="card">
-                      <div class="card__header">
-                        <p class="eyebrow">Selected Work</p>
-                        <h2>Selected Publications</h2>
-                        <p class="muted">
-                          Recent highlights from more than three dozen peer-reviewed papers.
-                        </p>
-                      </div>
-                    
-                      <ol class="styled-list">
-                        <li>
-                          Eini, M. R., M. Piniewski, P. Braun, E. A. Chiaradia, C. Farkas, L. Honzak, P. Kassai et al. (2026).
-                          Retention portfolios buffer climate impacts on floods, droughts, and water quality.
-                          <em>Journal of Environmental Management</em>, 417, 130877.
-                          <a href="https://doi.org/10.1016/j.jenvman.2026.130877" target="_blank" rel="noopener" style="color: var(--accent-2);">https://doi.org/10.1016/j.jenvman.2026.130877</a>
-                        </li>
+            <section id="publications" class="card">
+                <div class="card__header">
+                    <p class="eyebrow" data-i18n="pubs.eyebrow">Selected Work</p>
+                    <h2 data-i18n="pubs.title">Selected Publications</h2>
+                    <p class="muted" data-i18n="pubs.note">Recent highlights from more than three dozen peer-reviewed papers.</p>
+                </div>
 
-                        <li>
-                          Eini, M. R., Müller, B., & Strauch, M. (2026).
-                         From fixed calendars to dynamic triggers: climate-responsive field management with SWAT+ decision tables.
-                          <em>Journal of Hydrology</em>, 10.1016/j.jhydrol.2026.135767
-                        </li>
-                          
-                        <li>
-                          Eini, M. R., Conradt, T., & Piniewski, M. (2026). 
-                          Sequential hybridization enhances the reliability of a statistical crop yield model–exemplified by wheat and sugar beet yields in the provinces of Poland.
-                          <em>Theoretical and Applied Climatology</em>, 157(6), 386.
-                        </li> 
-                          
-                        <li>
-                          Eini, M. R., Salmani, H., Ghezelayagh, P., Nodeh, M., & Piniewski, M. (2026).
-                          Rising heavy precipitation extremes in Central European river basins under a high emission scenario.
-                          <em>Scientific Reports</em>.
-                        </li>
-                    
-                        <li>
-                          Piniewski, M., Čerkasova, N., Plunge, S., Strauch, M., Schürz, C., Braun, P.,
-                          Chiaradia, E. A., Eichenberger, J., Eini, M. R., Farkas, C., Forio, M. A., et al. (2026).
-                          Enhanced crop calibration for SWAT+: evaluating water, sediment and nutrient impacts across ten European catchments.
-                          <em>Environmental Modelling & Software</em>, 196, 106794.
-                        </li>
-                      </ol>
-                    
-                      <a href="publications.html" class="btn primary">
-                        View full publication list
-                      </a>
-                    </section>
+                <ol class="styled-list">
+                    <li>
+                        Eini, M. R., M. Piniewski, P. Braun, E. A. Chiaradia, C. Farkas, L. Honzak, P. Kassai et al. (2026).
+                        Retention portfolios buffer climate impacts on floods, droughts, and water quality.
+                        <em>Journal of Environmental Management</em>, 417, 130877.
+                        <a class="doi" href="https://doi.org/10.1016/j.jenvman.2026.130877" target="_blank" rel="noopener">https://doi.org/10.1016/j.jenvman.2026.130877</a>
+                    </li>
+                    <li>
+                        Eini, M. R., Müller, B., &amp; Strauch, M. (2026).
+                        From fixed calendars to dynamic triggers: climate-responsive field management with SWAT+ decision tables.
+                        <em>Journal of Hydrology</em>.
+                        <a class="doi" href="https://doi.org/10.1016/j.jhydrol.2026.135767" target="_blank" rel="noopener">https://doi.org/10.1016/j.jhydrol.2026.135767</a>
+                    </li>
+                    <li>
+                        Eini, M. R., Conradt, T., &amp; Piniewski, M. (2026).
+                        Sequential hybridization enhances the reliability of a statistical crop yield model–exemplified by wheat and sugar beet yields in the provinces of Poland.
+                        <em>Theoretical and Applied Climatology</em>, 157(6), 386.
+                        <a class="doi" href="https://doi.org/10.1007/s00704-026-06322-8" target="_blank" rel="noopener">https://doi.org/10.1007/s00704-026-06322-8</a>
+                    </li>
+                    <li>
+                        Eini, M. R., Salmani, H., Ghezelayagh, P., Nodeh, M., &amp; Piniewski, M. (2026).
+                        Rising heavy precipitation extremes in Central European river basins under a high emission scenario.
+                        <em>Scientific Reports</em>.
+                        <a class="doi" href="https://doi.org/10.1038/s41598-026-45624-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-026-45624-9</a>
+                    </li>
+                    <li>
+                        Piniewski, M., Čerkasova, N., Plunge, S., Strauch, M., Schürz, C., Braun, P.,
+                        Chiaradia, E. A., Eichenberger, J., Eini, M. R., Farkas, C., Forio, M. A., et al. (2026).
+                        Enhanced crop calibration for SWAT+: evaluating water, sediment and nutrient impacts across ten European catchments.
+                        <em>Environmental Modelling &amp; Software</em>, 196, 106794.
+                        <a class="doi" href="https://doi.org/10.1016/j.envsoft.2025.106794" target="_blank" rel="noopener">https://doi.org/10.1016/j.envsoft.2025.106794</a>
+                    </li>
+                </ol>
+
+                <a href="publications.html" class="btn primary" data-i18n="pubs.all">View full publication list</a>
+            </section>
         </main>
     </div>
 
@@ -332,11 +332,12 @@
 
     <footer>
         <div class="container footer-content">
-            <p>&copy; 2026 Mohammad Reza Eini</p>
+            <p>&copy; 2026 <span data-i18n="hero.name">Mohammad Reza Eini</span></p>
             <a href="mailto:hydmre@gmail.com">hydmre@gmail.com</a>
         </div>
     </footer>
 
+    <script src="i18n.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
