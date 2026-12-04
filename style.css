@@ -315,3 +315,93 @@ footer { padding: 28px 0; border-top: 1px solid var(--border); font-size: 0.88re
     .footer-content { flex-direction: column; }
     .lang-switch button { padding: 6px 8px; }
 }
+
+/* ---------- Hydrology illustrations (light water palette) ---------- */
+:root {
+    --water: #4f8fcc;
+    --water-soft: #a9c8e6;
+    --mist: #eef4fa;
+}
+.hero { position: relative; overflow: hidden; }
+.hero__content { position: relative; z-index: 1; }
+.hero__contours {
+    position: absolute;
+    z-index: 0;
+    top: -40px;
+    inset-inline-end: -120px;
+    width: min(980px, 85vw);
+    height: auto;
+    opacity: 0.9;
+    pointer-events: none;
+    -webkit-mask-image: radial-gradient(ellipse 70% 70% at 60% 45%, #000 45%, transparent 100%);
+            mask-image: radial-gradient(ellipse 70% 70% at 60% 45%, #000 45%, transparent 100%);
+}
+[dir="rtl"] .hero__contours { transform: scaleX(-1); }
+
+.hero__portrait { position: relative; }
+.hero__portrait .portrait-card { position: relative; z-index: 1; }
+.hero__catchment {
+    position: absolute;
+    z-index: 0;
+    width: 74%;
+    height: auto;
+    inset-inline-start: -45%;
+    bottom: -15%;
+    pointer-events: none;
+}
+
+.river-divider { position: relative; z-index: 1; margin-top: 40px; height: 26px; }
+.river-divider svg { display: block; width: 100%; height: 100%; }
+.river-divider .stream { stroke: var(--water); stroke-width: 1.6; opacity: 0.55; }
+.river-divider .bank { stroke: var(--water-soft); stroke-width: 1; opacity: 0.6; }
+
+.topic { display: flex; align-items: center; gap: 10px; margin: 18px 0 8px; }
+.topic h3 { margin: 0; }
+.topic__icon {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    padding: 7px;
+    border-radius: 10px;
+    background: var(--mist);
+    color: var(--water);
+}
+
+@media (max-width: 960px) {
+    .hero__contours { width: 125vw; top: -70px; inset-inline-end: -35vw; opacity: 0.55; }
+    .hero__portrait { justify-self: start; width: min(220px, 60vw); }
+    .hero__catchment { width: 72%; inset-inline-start: 82%; bottom: -4%; }
+    .river-divider { margin-top: 24px; }
+}
+
+/* ---------- Scroll-driven river between sidebar and content ---------- */
+.layout { position: relative; }
+.flow { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.flow__svg { position: absolute; top: 0; left: 0; overflow: visible; }
+.flow__bed path, .flow__tribs .bed { stroke: #e8f0f7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.flow__water path, .flow__tribs .water { stroke: var(--water); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.flow__water path { opacity: 0.75; }
+.flow__tribs .water { opacity: 0.6; transition: stroke-dashoffset 0.9s ease-out; }
+.flow__tribs .water.on { stroke-dashoffset: 0 !important; }
+.flow__stations circle { fill: #ffffff; stroke: #b9d0e6; stroke-width: 1.3; transition: fill 0.4s ease, stroke 0.4s ease; }
+.flow__stations circle.on { fill: var(--water); stroke: var(--water); }
+.flow__spring { fill: #ffffff; stroke: var(--water); stroke-width: 1.4; }
+.flow__drop { fill: var(--water); transition: opacity 0.3s ease; }
+.flow__halo { fill: var(--water); opacity: 0.16; transition: opacity 0.3s ease; animation: flow-pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes flow-pulse { 0%, 100% { transform: scale(0.8); } 50% { transform: scale(1.25); } }
+.profile-card, .content { position: relative; z-index: 1; }
+
+/* ---------- Drifting background motifs ---------- */
+.card { position: relative; isolation: isolate; }
+.motif { position: absolute; z-index: -1; top: -6px; inset-inline-end: -36px; width: 210px; pointer-events: none; }
+.motif img { display: block; width: 100%; height: auto; opacity: 0.85; will-change: transform; }
+[dir="rtl"] .motif img { transform-origin: center; }
+#skills .motif, #projects .motif { top: -18px; }
+
+@media (max-width: 960px) {
+    .motif { width: 150px; inset-inline-end: -10px; top: -4px; opacity: 0.7; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .flow__halo { animation: none; }
+    .flow__tribs .water { transition: none; }
+}

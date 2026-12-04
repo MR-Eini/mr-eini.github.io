@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 170" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Surface with a sinkhole (doline) -->
+  <path d="M6 40c22-2 40-1 56 0 10 1 16 6 22 16s14 14 22 14 15-4 21-14 12-16 24-16c26 0 46-2 73 0" stroke="#c4d7ea" stroke-width="1.3"/>
+  <!-- Limestone bedding -->
+  <g stroke="#dfe8f1" stroke-width="1">
+    <path d="M6 64h66M140 64h84M6 90h218M6 116h218M6 142h218"/>
+    <path d="M30 64v26M60 64v26M160 64v26M196 64v26M18 90v26M52 90v26M88 90v26M126 90v26M170 90v26M206 90v26M36 116v26M74 116v26M112 116v26M150 116v26M188 116v26"/>
+  </g>
+  <!-- Solution conduit from the sinkhole to a spring -->
+  <path d="M106 70c-2 14 6 22 2 34s-18 14-14 26 22 10 42 10 34 0 52 2 24 4 30 4" stroke="#7fb0de" stroke-width="1.8"/>
+  <path d="M106 70c-2 14 6 22 2 34s-18 14-14 26 22 10 42 10 34 0 52 2 24 4 30 4" stroke="#a9c8e6" stroke-width="6" opacity=".25"/>
+  <!-- Spring outflow -->
+  <circle cx="220" cy="146" r="2.8" fill="#4f8fcc"/>
+  <!-- Recharge drops into the doline -->
+  <g stroke="#9fc2e3" stroke-width="1.1">
+    <path d="M98 30l-3 7M108 26l-3 7M118 30l-3 7"/>
+  </g>
+</svg>

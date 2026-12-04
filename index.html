@@ -34,6 +34,7 @@
     <canvas id="backgroundCanvas"></canvas>
 
     <header class="hero">
+        <img class="hero__contours" src="img/contours.svg" alt="" aria-hidden="true" width="900" height="560">
         <div class="hero__content container">
             <div class="hero__text">
                 <p class="eyebrow" data-i18n="hero.eyebrow">Hydrology &amp; Climate Resilience</p>
@@ -52,11 +53,18 @@
                 </div>
             </div>
             <div class="hero__portrait">
+                <img class="hero__catchment" src="img/catchment.svg" alt="" aria-hidden="true" width="400" height="480">
                 <div class="portrait-card">
                     <img src="Image_.png" alt="Mohammad Reza Eini portrait" width="896" height="1115">
                     <div class="badge" data-i18n="hero.badge">SGGW - Warsaw, Poland</div>
                 </div>
             </div>
+        </div>
+        <div class="river-divider container" aria-hidden="true">
+            <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none" stroke-linecap="round">
+                <path class="bank" d="M0 27C100 27 140 13 220 15S360 39 450 35S600 11 700 17S860 39 960 31S1120 17 1200 21" vector-effect="non-scaling-stroke"/>
+                <path class="stream" d="M0 22C100 22 140 8 220 10S360 34 450 30S600 6 700 12S860 34 960 26S1120 12 1200 16" vector-effect="non-scaling-stroke"/>
+            </svg>
         </div>
     </header>
 
@@ -151,6 +159,7 @@
             </section>
 
             <section id="research" class="card">
+                <div class="motif" aria-hidden="true"><img src="img/motif-rain.svg" alt="" width="220" height="170" data-drift="-0.14" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="research.eyebrow">Focus Areas</p>
                     <h2 data-i18n="research.title">Research Interests</h2>
@@ -164,24 +173,24 @@
                 </div>
                 <div class="grid two-cols">
                     <div>
-                        <h3 data-i18n="r.h1">Process-Based &amp; AI Models</h3>
+                        <div class="topic"><svg class="topic__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18"/><path d="M5.5 17c2 0 2.8-9 4.8-9s2.6 6 4.6 6 2.3-3 6.1-3"/></svg><h3 data-i18n="r.h1">Process-Based &amp; AI Models</h3></div>
                         <ul class="styled-list">
                             <li data-i18n="r.l1">Watershed simulations with SWAT &amp; SWAT-MODFLOW, emphasizing karstic and peatland hydrology.</li>
                             <li data-i18n="r.l2">AI methods (ANN, SVM) fused with satellite data for drought and flood prediction.</li>
                         </ul>
-                        <h3 data-i18n="r.h2">Climate Adaptation</h3>
+                        <div class="topic"><svg class="topic__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 15a4 4 0 1 1 1-7.9A5 5 0 0 1 17.6 8 3.5 3.5 0 0 1 17 15H7z"/><path d="M9 18l-1 2.5M13 18l-1 2.5M17 18l-1 2.5"/></svg><h3 data-i18n="r.h2">Climate Adaptation</h3></div>
                         <ul class="styled-list">
                             <li data-i18n="r.l3">Assessing extreme events and their influence on water availability and crop productivity.</li>
                             <li data-i18n="r.l4">Scenario-building to guide adaptive management and risk reduction.</li>
                         </ul>
                     </div>
                     <div>
-                        <h3 data-i18n="r.h3">Water Management</h3>
+                        <div class="topic"><svg class="topic__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3.5 4.5 6 7.6 6 10.5a6 6 0 0 1-12 0C6 10.6 8.5 7.5 12 3z"/><path d="M8.6 14.5h6.8M9.8 17.2h4.4"/></svg><h3 data-i18n="r.h3">Water Management</h3></div>
                         <ul class="styled-list">
                             <li data-i18n="r.l5">Basin-scale water accounting and policy frameworks for sustainable allocation.</li>
                             <li data-i18n="r.l6">Socio-economic lenses on rural livelihoods, ecosystem services, and food security.</li>
                         </ul>
-                        <h3 data-i18n="r.h4">Remote Sensing &amp; Policy</h3>
+                        <div class="topic"><svg class="topic__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20c3-2 6-2 9 0s6 2 9 0"/><rect x="10" y="3.5" width="4" height="4" rx=".5"/><path d="M5.5 5.5H10M14 5.5h4.5M5.5 4v3M18.5 4v3M12 7.5v2.5"/><path d="M9.3 13.3a3.8 3.8 0 0 1 5.4 0"/></svg><h3 data-i18n="r.h4">Remote Sensing &amp; Policy</h3></div>
                         <ul class="styled-list">
                             <li data-i18n="r.l7">Satellite precipitation, soil moisture, and evapotranspiration to refine water balance estimates.</li>
                             <li data-i18n="r.l8">Co-designing science-based tools with stakeholders for climate adaptation.</li>
@@ -191,6 +200,7 @@
             </section>
 
             <section id="education" class="card">
+                <div class="motif" aria-hidden="true"><img src="img/motif-karst.svg" alt="" width="230" height="170" data-drift="-0.18" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="edu.eyebrow">Academic Path</p>
                     <h2 data-i18n="edu.title">Education</h2>
@@ -223,6 +233,7 @@
             </section>
 
             <section id="skills" class="card">
+                <div class="motif" aria-hidden="true"><img src="img/motif-groundwater.svg" alt="" width="230" height="170" data-drift="-0.12" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="skills.eyebrow">Toolbox</p>
                     <h2 data-i18n="skills.title">Technical Skills</h2>
@@ -250,6 +261,7 @@
             </section>
 
             <section id="projects" class="card">
+                <div class="motif" aria-hidden="true"><img src="img/motif-wetland.svg" alt="" width="230" height="160" data-drift="-0.16" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="proj.eyebrow">Impact in Motion</p>
                     <h2 data-i18n="proj.title">Projects</h2>
@@ -285,6 +297,7 @@
             </section>
 
             <section id="publications" class="card">
+                <div class="motif" aria-hidden="true"><img src="img/motif-hydrograph.svg" alt="" width="240" height="160" data-drift="-0.14" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="pubs.eyebrow">Selected Work</p>
                     <h2 data-i18n="pubs.title">Selected Publications</h2>
@@ -341,5 +354,6 @@
 
     <script src="i18n.js"></script>
     <script src="script.js"></script>
+    <script src="flow.js" defer></script>
 </body>
 </html>

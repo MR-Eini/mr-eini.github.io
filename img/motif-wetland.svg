@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Open water with ripples -->
+  <path d="M8 92c20-3 36 3 56 0s34-4 52 0 34 4 52 0 34-3 54 0" stroke="#9fc2e3" stroke-width="1.4"/>
+  <path d="M40 104c14-2 26 2 40 0M120 106c14-2 26 2 40 0" stroke="#bcd4ea" stroke-width="1"/>
+  <!-- Reeds and sedges -->
+  <g stroke="#bccfbf" stroke-width="1.2">
+    <path d="M30 92c-1-20 1-38 6-56M36 92c0-16 4-30 12-42M26 92c-3-14-8-24-16-30"/>
+    <path d="M36 36c-2-6-1-12 2-16" stroke-width="3" stroke="#c9d8c8"/>
+    <path d="M176 92c-1-22 2-40 8-58M182 92c1-14 6-26 14-36M172 92c-4-12-10-22-18-26"/>
+    <path d="M184 34c-2-6-1-12 2-16" stroke-width="3" stroke="#c9d8c8"/>
+    <path d="M100 92c0-10 2-18 6-24M104 92c2-8 6-14 12-18M96 92c-2-8-6-14-12-16"/>
+  </g>
+  <!-- Peat layers -->
+  <g stroke="#e3e9e2" stroke-width="1">
+    <path d="M8 120c40-2 80-2 112 0s70 2 102 0"/>
+    <path d="M8 136c40-2 80-2 112 0s70 2 102 0"/>
+    <path d="M8 152c40-2 80-2 112 0s70 2 102 0"/>
+  </g>
+  <g stroke="#e9eee8" stroke-width="1">
+    <path d="M20 124l6 8M48 124l6 8M76 124l6 8M104 124l6 8M132 124l6 8M160 124l6 8M188 124l6 8M34 140l6 8M62 140l6 8M90 140l6 8M118 140l6 8M146 140l6 8M174 140l6 8M202 140l6 8"/>
+  </g>
+</svg>
