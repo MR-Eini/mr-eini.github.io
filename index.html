@@ -1,3 +1,6 @@
+---
+# Front matter lets GitHub Pages (Jekyll) stamp asset links with the build time, so browsers fetch fresh CSS/JS/images after each publish.
+---
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
@@ -28,7 +31,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>
     <canvas id="backgroundCanvas"></canvas>
@@ -52,7 +55,7 @@
                 </div>
             </div>
             <div class="hero__portrait">
-                <img class="hero__map" src="img/basin-map.svg" alt="" aria-hidden="true" width="540" height="500">
+                <img class="hero__map" src="img/basin-map.svg?v={{ site.time | date: '%s' }}" alt="" aria-hidden="true" width="540" height="500">
                 <div class="portrait-card">
                     <img src="Image_.png" alt="Mohammad Reza Eini portrait" width="896" height="1115">
                 </div>
@@ -157,7 +160,7 @@
             </section>
 
             <section id="research" class="card">
-                <div class="motif" aria-hidden="true"><img src="img/motif-rain.svg" alt="" width="220" height="170" data-drift="-0.14" loading="lazy"></div>
+                <div class="motif" aria-hidden="true"><img src="img/motif-rain.svg?v={{ site.time | date: '%s' }}" alt="" width="220" height="170" data-drift="-0.14" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="research.eyebrow">Focus Areas</p>
                     <h2 data-i18n="research.title">Research Interests</h2>
@@ -198,7 +201,7 @@
             </section>
 
             <section id="education" class="card">
-                <div class="motif" aria-hidden="true"><img src="img/motif-karst.svg" alt="" width="230" height="170" data-drift="-0.18" loading="lazy"></div>
+                <div class="motif" aria-hidden="true"><img src="img/motif-karst.svg?v={{ site.time | date: '%s' }}" alt="" width="230" height="170" data-drift="-0.18" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="edu.eyebrow">Academic Path</p>
                     <h2 data-i18n="edu.title">Education</h2>
@@ -231,7 +234,7 @@
             </section>
 
             <section id="skills" class="card">
-                <div class="motif" aria-hidden="true"><img src="img/motif-groundwater.svg" alt="" width="230" height="170" data-drift="-0.12" loading="lazy"></div>
+                <div class="motif" aria-hidden="true"><img src="img/motif-groundwater.svg?v={{ site.time | date: '%s' }}" alt="" width="230" height="170" data-drift="-0.12" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="skills.eyebrow">Toolbox</p>
                     <h2 data-i18n="skills.title">Technical Skills</h2>
@@ -259,7 +262,7 @@
             </section>
 
             <section id="projects" class="card">
-                <div class="motif" aria-hidden="true"><img src="img/motif-wetland.svg" alt="" width="230" height="160" data-drift="-0.16" loading="lazy"></div>
+                <div class="motif" aria-hidden="true"><img src="img/motif-wetland.svg?v={{ site.time | date: '%s' }}" alt="" width="230" height="160" data-drift="-0.16" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="proj.eyebrow">Impact in Motion</p>
                     <h2 data-i18n="proj.title">Projects</h2>
@@ -295,7 +298,7 @@
             </section>
 
             <section id="publications" class="card">
-                <div class="motif" aria-hidden="true"><img src="img/motif-hydrograph.svg" alt="" width="240" height="160" data-drift="-0.14" loading="lazy"></div>
+                <div class="motif" aria-hidden="true"><img src="img/motif-hydrograph.svg?v={{ site.time | date: '%s' }}" alt="" width="240" height="160" data-drift="-0.14" loading="lazy"></div>
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="pubs.eyebrow">Selected Work</p>
                     <h2 data-i18n="pubs.title">Selected Publications</h2>
@@ -343,7 +346,7 @@
     <button id="scrollToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
 
     <div class="landscape" aria-hidden="true">
-        <img src="img/landscape.svg" alt="" width="1600" height="410" loading="lazy">
+        <img src="img/landscape.svg?v={{ site.time | date: '%s' }}" alt="" width="1600" height="410" loading="lazy">
     </div>
 
     <footer>
@@ -353,8 +356,8 @@
         </div>
     </footer>
 
-    <script src="i18n.js"></script>
-    <script src="script.js"></script>
-    <script src="flow.js" defer></script>
+    <script src="i18n.js?v={{ site.time | date: '%s' }}"></script>
+    <script src="script.js?v={{ site.time | date: '%s' }}"></script>
+    <script src="flow.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
