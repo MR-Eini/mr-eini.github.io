@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 9)">
   <!-- Cloud -->
   <path d="M58 62a22 22 0 0 1 6-43 30 30 0 0 1 56-4 24 24 0 0 1 38 18 18 18 0 0 1-4 36H62a18 18 0 0 1-4-7z" fill="#f4f8fc" stroke="#c4d7ea" stroke-width="1.3"/>
   <!-- Rain -->
@@ -13,5 +14,6 @@
   <!-- Infiltration arrows -->
   <g stroke="#b9d0e6" stroke-width="1">
     <path d="M60 146v10M57 153l3 3 3-3M100 147v10M97 154l3 3 3-3"/>
+  </g>
   </g>
 </svg>
