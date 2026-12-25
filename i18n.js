@@ -117,6 +117,14 @@
             'pubs.note': 'Najnowsze wybrane prace spośród ponad 36 recenzowanych artykułów.',
             'pubs.all': 'Zobacz pełną listę publikacji',
 
+            'season.label': 'Pora roku na ilustracji',
+            'season.spring': 'Wiosna',
+            'season.summer': 'Lato',
+            'season.autumn': 'Jesień',
+            'season.winter': 'Zima',
+            'season.pause': 'Zatrzymaj animację',
+            'season.play': 'Odtwórz animację',
+
             'fp.role': 'Adiunkt, SGGW',
             'fp.back': '← Powrót do strony głównej',
             'fp.eyebrow': 'Dorobek naukowy',
@@ -235,6 +243,14 @@
             'pubs.title': 'مقالات منتخب',
             'pubs.note': 'گزیده‌ای از تازه‌ترین آثار از میان بیش از ۳۶ مقاله داوری‌شده.',
             'pubs.all': 'مشاهده فهرست کامل مقالات',
+
+            'season.label': 'فصل نمایش‌داده‌شده در منظره',
+            'season.spring': 'بهار',
+            'season.summer': 'تابستان',
+            'season.autumn': 'پاییز',
+            'season.winter': 'زمستان',
+            'season.pause': 'توقف پویانمایی',
+            'season.play': 'پخش پویانمایی',
 
             'fp.role': 'استادیار، SGGW',
             'fp.back': '→ بازگشت به صفحه اصلی',

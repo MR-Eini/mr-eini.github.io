@@ -345,6 +345,14 @@
 
     <button id="scrollToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
 
+    <div class="season-switch" id="seasonSwitch" role="group" aria-labelledby="seasonLabel" hidden>
+        <span class="visually-hidden" id="seasonLabel" data-i18n="season.label">Season shown in the landscape</span>
+        <button type="button" data-season="spring" data-i18n="season.spring">Spring</button>
+        <button type="button" data-season="summer" data-i18n="season.summer">Summer</button>
+        <button type="button" data-season="autumn" data-i18n="season.autumn">Autumn</button>
+        <button type="button" data-season="winter" data-i18n="season.winter">Winter</button>
+        <button type="button" class="season-switch__toggle"><i class="fas fa-pause" aria-hidden="true"></i><span class="visually-hidden" data-i18n="season.pause">Pause animation</span><span class="visually-hidden" data-i18n="season.play" hidden>Play animation</span></button>
+    </div>
     <div class="landscape" aria-hidden="true">
         <img src="img/landscape.svg?v={{ site.time | date: '%s' }}" alt="" width="1600" height="410" loading="lazy">
     </div>
@@ -359,5 +367,6 @@
     <script src="i18n.js?v={{ site.time | date: '%s' }}"></script>
     <script src="script.js?v={{ site.time | date: '%s' }}"></script>
     <script src="flow.js?v={{ site.time | date: '%s' }}" defer></script>
+    <script src="seasons.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
