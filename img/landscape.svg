@@ -51,7 +51,7 @@
 @keyframes ls-vapour{0%{transform:translateY(8px);opacity:0}35%{opacity:.8}100%{transform:translateY(-26px);opacity:0}}
 @keyframes ls-turn{to{transform:rotate(360deg)}}
 @keyframes ls-flock{0%{transform:translate(480px,120px);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translate(1230px,66px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.ls *{animation:none!important}.ls .flock{transform:translate(840px,96px)}.ls :is(.vapour,.seep) path{opacity:.7}}
+@media (prefers-reduced-motion:reduce){.ls:not([data-season]) *{animation:none!important}}
 </style>
 </defs>
 <rect width="1600" height="440" fill="url(#ls-sky)"/>

@@ -18,7 +18,9 @@
     var buttons = Array.prototype.slice.call(bar.querySelectorAll('[data-season]'));
     var toggle = bar.querySelector('.season-switch__toggle');
     var svg, season, timer, leaving;
-    var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;   // then it only moves on request
+    // Reduced motion: the seasons still cross-fade, but rain, snow and the rest hold still until the visitor presses play
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var paused = false;
     var visible = false;
 
     function currentSeason() {                       // meteorological seasons: March–May is spring, and so on
@@ -48,10 +50,11 @@
     }
 
     function refresh() {
-        svg.classList.toggle('is-idle', paused || !visible);
-        toggle.querySelector('[data-i18n="season.pause"]').hidden = paused;
-        toggle.querySelector('[data-i18n="season.play"]').hidden = !paused;
-        toggle.querySelector('i').className = 'fas ' + (paused ? 'fa-play' : 'fa-pause');
+        var still = paused || calm;
+        svg.classList.toggle('is-idle', still || !visible);
+        toggle.querySelector('[data-i18n="season.pause"]').hidden = still;
+        toggle.querySelector('[data-i18n="season.play"]').hidden = !still;
+        toggle.querySelector('i').className = 'fas ' + (still ? 'fa-play' : 'fa-pause');
     }
 
     function start(source) {
@@ -66,7 +69,11 @@
         buttons.forEach(function (b) {
             b.addEventListener('click', function () { show(b.getAttribute('data-season')); schedule(HOLD_CHOSEN); });
         });
-        toggle.addEventListener('click', function () { paused = !paused; refresh(); schedule(HOLD / 3); });
+        toggle.addEventListener('click', function () {
+            if (calm) calm = false; else paused = !paused;
+            refresh();
+            schedule(HOLD);
+        });
 
         new IntersectionObserver(function (entries) {
             visible = entries[entries.length - 1].isIntersecting;
