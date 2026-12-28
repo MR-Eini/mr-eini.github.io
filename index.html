@@ -57,7 +57,7 @@
             <div class="hero__portrait">
                 <img class="hero__map" src="img/basin-map.svg?v={{ site.time | date: '%s' }}" alt="" aria-hidden="true" width="540" height="500">
                 <div class="portrait-card">
-                    <img src="Image_.png" alt="Mohammad Reza Eini portrait" width="896" height="1115">
+                    <img src="portrait.webp" alt="Mohammad Reza Eini portrait" width="896" height="1115">
                 </div>
             </div>
         </div>
@@ -83,6 +83,7 @@
                 <li><a href="#education" data-i18n="nav.education">Education</a></li>
                 <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
                 <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#software" data-i18n="nav.software">Software</a></li>
                 <li><a href="#publications" data-i18n="nav.selected">Selected Publications</a></li>
                 <li><a href="publications.html" data-i18n="nav.full">Full Publications</a></li>
                 <li><a href="#teaching" data-i18n="nav.teaching">Teaching</a></li>
@@ -110,6 +111,7 @@
             <div class="profile-card__links">
                 <a href="https://www.researchgate.net/profile/Mohammad_Reza_Eini" target="_blank" rel="noopener"><i class="fab fa-researchgate"></i> ResearchGate</a>
                 <a href="https://scholar.google.com/citations?user=8WN65OIAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+                <a href="https://orcid.org/0000-0002-3323-5952" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
                 <a href="https://www.linkedin.com/in/MREini/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
                 <a href="https://www.scopus.com/authid/detail.uri?authorId=57207841053" target="_blank" rel="noopener"><i class="fas fa-book"></i> Scopus</a>
                 <a href="https://bw.sggw.edu.pl/info/author/WULS2d5423f309064ba0b1de52f4bb4901af/" target="_blank" rel="noopener"><i class="fas fa-school"></i> SGGW</a>
@@ -128,35 +130,63 @@
                     <h2 data-i18n="about.title">About Me</h2>
                 </div>
                 <p data-i18n="about.p1">
-                    I am Dr. Mohammad Reza Eini, an Assistant Professor at the Warsaw University of Life Sciences
-                    (SGGW), specializing in Environmental Engineering and Water Resources. My career is dedicated
-                    to advancing global water security and planetary health under changing climatic conditions.
-                    My academic background includes a B.S. from the University of Tabriz, an M.Sc. from the
-                    University of Tehran, and a PhD with distinction from SGGW, providing a strong multidisciplinary
-                    foundation in hydrology, climate science, and advanced environmental modelling.
+                    I am an Assistant Professor at the Warsaw University of Life Sciences (SGGW), working on hydrology,
+                    water resources, and environmental modelling. I hold a PhD with distinction from SGGW, an M.Sc. from
+                    the University of Tehran, and a B.Sc. from the University of Tabriz, and I have held research
+                    fellowships at PIK, UFZ, IRPI-CNR, and the Free University of Berlin.
                 </p>
                 <p data-i18n="about.p2">
-                    My research focuses on advancing climate-resilient water, agriculture, and ecosystem modelling
-                    through the integration of process-based hydrological models, agro-hydrological simulations,
-                    remote sensing, and AI/data-driven methods. I am particularly interested in improving the
-                    reliability of models such as SWAT, SWAT+, and SWAT-MODFLOW for assessing climate-change
-                    impacts on streamflow, drought, crop yield, soil moisture, water storage, nutrient transport,
-                    and ecosystem services across agricultural and transboundary river basins.
+                    I combine process-based models (SWAT, SWAT+, SWAT-MODFLOW) with machine learning, satellite
+                    observations, and climate projections to understand how climate change alters streamflow, drought,
+                    soil moisture, nutrient transport, and crop yield in agricultural and transboundary river basins.
+                    My recent work covers dynamic agricultural management, nature-based water retention, peatland
+                    dynamics, and water accounting, in support of practical decisions on adaptation and basin management.
                 </p>
-                <p data-i18n="about.p3">
-                    A central theme of my work is the development of hybrid modelling frameworks that combine
-                    physically based representations of hydrological and agricultural processes with machine learning,
-                    satellite observations, and climate projections. My recent research has expanded toward dynamic
-                    agricultural management under climate change, large-scale water-quality assessment,
-                    nutrient-load reduction, nature-based solutions, peatland dynamics, and water accounting for
-                    sustainable basin management.
-                </p>
-                <p data-i18n="about.p4">
-                    Through international collaborations/fellowships with institutions such as PIK, UFZ, IRPI-CNR, and the
-                    Free University of Berlin, my research aims to support evidence-based decision-making for
-                    climate adaptation, sustainable water resources management, agricultural resilience, and
-                    planetary health.
-                </p>
+            </section>
+
+            <section id="findings" class="card">
+                <div class="card__header">
+                    <p class="eyebrow" data-i18n="find.eyebrow">What the Work Shows</p>
+                    <h2 data-i18n="find.title">Key Findings</h2>
+                </div>
+                <div class="findings">
+                    <article class="finding">
+                        <h3 data-i18n="f1.h">Fixed crop calendars distort climate-impact estimates</h3>
+                        <p class="finding__ctx" data-i18n="f1.c">SWAT+ with rule-based field management, one German catchment, three late-century climates</p>
+                        <ul class="finding__rows">
+                            <li class="up"><span data-i18n="f1.a">Silage-maize yield, dynamic rules vs. fixed calendar</span><b data-i18n="f1.av">+28 to +48%</b></li>
+                            <li class="down"><span data-i18n="f1.b">Nitrate in runoff under winter wheat, dynamic rules vs. baseline</span><b data-i18n="f1.bv">−49 to −87%</b></li>
+                        </ul>
+                        <a href="https://doi.org/10.1016/j.jhydrol.2026.135767" target="_blank" rel="noopener"><cite>Journal of Hydrology, 2026</cite></a>
+                    </article>
+                    <article class="finding">
+                        <h3 data-i18n="f2.h">Water retention lowers flood risk more than drought risk</h3>
+                        <p class="finding__ctx" data-i18n="f2.c">Stakeholder-designed retention portfolios in five European agricultural catchments, SWAT+</p>
+                        <ul class="finding__rows">
+                            <li class="down"><span data-i18n="f2.a">Flood peaks and pollutant export</span><b data-i18n="f2.av">Reduced in all five</b></li>
+                            <li class="flat"><span data-i18n="f2.b">Low flows and drought duration</span><b data-i18n="f2.bv">Limited improvement</b></li>
+                        </ul>
+                        <a href="https://doi.org/10.1016/j.jenvman.2026.130877" target="_blank" rel="noopener"><cite>Journal of Environmental Management, 2026</cite></a>
+                    </article>
+                    <article class="finding">
+                        <h3 data-i18n="f3.h">Heavy rain is projected to intensify in the Vistula and Oder basins</h3>
+                        <p class="finding__ctx" data-i18n="f3.c">EURO-CORDEX projections for 2006–2100 under the high-emission RCP8.5 scenario</p>
+                        <ul class="finding__rows">
+                            <li class="up"><span data-i18n="f3.a">Heavy-rain days and maximum 1- and 5-day rainfall</span><b data-i18n="f3.av">Significant increase</b></li>
+                            <li class="flat"><span data-i18n="f3.b">Length of dry and wet spells</span><b data-i18n="f3.bv">Uncertain</b></li>
+                        </ul>
+                        <a href="https://doi.org/10.1038/s41598-026-45624-9" target="_blank" rel="noopener"><cite>Scientific Reports, 2026</cite></a>
+                    </article>
+                    <article class="finding">
+                        <h3 data-i18n="f4.h">Drought indices make regional yield models more reliable</h3>
+                        <p class="finding__ctx" data-i18n="f4.c">Wheat and sugar beet in the provinces of Poland, statistical model ABSOLUT</p>
+                        <ul class="finding__rows">
+                            <li class="up"><span data-i18n="f4.a">Wheat: weather plus drought indices</span><b data-i18n="f4.av">Better than weather alone</b></li>
+                            <li class="up"><span data-i18n="f4.b">Sugar beet: soil moisture index alone</span><b data-i18n="f4.bv">Better than with weather added</b></li>
+                        </ul>
+                        <a href="https://doi.org/10.1007/s00704-026-06322-8" target="_blank" rel="noopener"><cite>Theoretical and Applied Climatology, 2026</cite></a>
+                    </article>
+                </div>
             </section>
 
             <section id="research" class="card">
@@ -240,11 +270,12 @@
                     <h2 data-i18n="skills.title">Technical Skills</h2>
                 </div>
                 <div class="skills-grid">
-                    <div class="skill"><h3 data-i18n="s1.h">Modeling</h3><p data-i18n="s1.p">Process-based &amp; data-driven hydrological models</p></div>
-                    <div class="skill"><h3 data-i18n="s2.h">Computing</h3><p>R, Fortran, Python</p></div>
-                    <div class="skill"><h3 data-i18n="s3.h">Applications</h3><p>ArcGIS, QGIS</p></div>
-                    <div class="skill"><h3 data-i18n="s4.h">Scientific Writing</h3><p data-i18n="s4.p">Peer-reviewed papers &amp; research projects</p></div>
-                    <div class="skill"><h3 data-i18n="s5.h">Data</h3><p data-i18n="s5.p">Curating, cleaning, and managing complex datasets</p></div>
+                    <div class="skill"><h3 data-i18n="s1.h">Process-based models</h3><p>SWAT, SWAT+, SWAT-MODFLOW</p></div>
+                    <div class="skill"><h3 data-i18n="s2.h">Data-driven models</h3><p data-i18n="s2.p">Neural networks, support vector machines, statistical yield models</p></div>
+                    <div class="skill"><h3 data-i18n="s3.h">Climate and satellite data</h3><p data-i18n="s3.p">EURO-CORDEX, PERSIANN, satellite soil moisture, reanalyses</p></div>
+                    <div class="skill"><h3 data-i18n="s4.h">Drought and extremes</h3><p>SPI, SPEI, SMI, ETCCDI indices</p></div>
+                    <div class="skill"><h3 data-i18n="s5.h">Programming</h3><p>R, Python, Fortran</p></div>
+                    <div class="skill"><h3 data-i18n="s6.h">GIS</h3><p>ArcGIS, QGIS</p></div>
                 </div>
             </section>
 
@@ -258,6 +289,47 @@
                     <li data-i18n="fel.2">Potsdam Institute for Climate Impact Research – PIK, Potsdam, Germany (Spring/Summer 2023)</li>
                     <li data-i18n="fel.3">Free University of Berlin - FUB, Berlin, Germany (Summer 2025)</li>
                     <li data-i18n="fel.4">Helmholtz Centre for Environmental Research – UFZ, Leipzig, Germany (Fall 2023 - Fall 2025)</li>
+                </ul>
+            </section>
+
+            <section id="map" class="card">
+                <div class="card__header">
+                    <p class="eyebrow" data-i18n="map.eyebrow">Geography</p>
+                    <h2 data-i18n="map.title">Where I Work</h2>
+                    <p class="muted" data-i18n="map.note">Study areas, research stays, and project sites. Select a point for details.</p>
+                </div>
+                <div class="maps">
+                    <figure>
+                        <div class="map">
+                            <img src="img/map-europe.svg?v={{ site.time | date: '%s' }}" alt="" width="400" height="400" loading="lazy">
+                            <button type="button" class="pin pin--home" data-pin="warsaw" style="left:63.2%;top:32.3%" aria-label="warsaw"></button>
+                            <button type="button" class="pin pin--study" data-pin="biebrza" style="left:68.8%;top:23.2%" data-n="1" aria-label="biebrza"></button>
+                            <button type="button" class="pin pin--study" data-pin="poland" style="left:49.4%;top:36.2%" data-n="9" aria-label="poland"></button>
+                            <button type="button" class="pin pin--project" data-pin="lithuania" style="left:73.2%;top:11.1%" aria-label="lithuania"></button>
+                            <button type="button" class="pin pin--stay" data-pin="berlin" style="left:32%;top:30.2%" aria-label="berlin"></button>
+                            <button type="button" class="pin pin--stay" data-pin="leipzig" style="left:28.4%;top:37%" aria-label="leipzig"></button>
+                            <button type="button" class="pin pin--stay" data-pin="perugia" style="left:24.4%;top:90.5%" aria-label="perugia"></button>
+                        </div>
+                        <figcaption data-i18n="map.europe">Central Europe and the Baltic</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="map">
+                            <img src="img/map-iran.svg?v={{ site.time | date: '%s' }}" alt="" width="400" height="400" loading="lazy">
+                            <button type="button" class="pin pin--study" data-pin="karkheh" style="left:24.1%;top:44%" data-n="1" aria-label="karkheh"></button>
+                            <button type="button" class="pin pin--study" data-pin="dez" style="left:31.1%;top:48.9%" data-n="1" aria-label="dez"></button>
+                            <button type="button" class="pin pin--study" data-pin="maharlu" style="left:49%;top:68.5%" data-n="3" aria-label="maharlu"></button>
+                            <button type="button" class="pin pin--study" data-pin="nwiran" style="left:20.8%;top:19.5%" data-n="1" aria-label="nwiran"></button>
+                            <button type="button" class="pin pin--study" data-pin="iran" style="left:66.8%;top:46.6%" data-n="3" aria-label="iran"></button>
+                        </div>
+                        <figcaption data-i18n="map.iranCap">Iran</figcaption>
+                    </figure>
+                </div>
+                <div class="map-info" id="mapInfo" aria-live="polite"></div>
+                <ul class="map-key">
+                    <li class="k-study" data-i18n="map.kStudy">Study area (number of papers)</li>
+                    <li class="k-stay" data-i18n="map.kStay">Research fellowship</li>
+                    <li class="k-project" data-i18n="map.kProject">Project site</li>
+                    <li class="k-home" data-i18n="map.kHome">Home institution</li>
                 </ul>
             </section>
 
@@ -286,6 +358,30 @@
                 </div>
             </section>
 
+            <section id="software" class="card">
+                <div class="card__header">
+                    <p class="eyebrow" data-i18n="sw.eyebrow">Open Source</p>
+                    <h2 data-i18n="sw.title">Software</h2>
+                </div>
+                <div class="tools">
+                    <article class="tool">
+                        <h3>ThermoPheno</h3>
+                        <p data-i18n="sw.1">R package and Shiny app that simulates crop planting, maturity, and harvest dates from daily temperature, for historical and future climates.</p>
+                        <p class="tool__links"><a href="https://mr-eini.github.io/ThermoPheno/" target="_blank" rel="noopener" data-i18n="sw.site">Website</a> <a href="https://github.com/MR-Eini/ThermoPheno" target="_blank" rel="noopener">GitHub</a> <a href="https://doi.org/10.5281/zenodo.23619166" target="_blank" rel="noopener">DOI</a></p>
+                    </article>
+                    <article class="tool">
+                        <h3>YieldLag</h3>
+                        <p data-i18n="sw.2">R package for regional crop-yield modelling from monthly weather, including compound hot-dry effects and chronological validation.</p>
+                        <p class="tool__links"><a href="https://mr-eini.github.io/yieldlag/" target="_blank" rel="noopener" data-i18n="sw.site">Website</a> <a href="https://github.com/MR-Eini/yieldlag" target="_blank" rel="noopener">GitHub</a> <a href="https://doi.org/10.5281/zenodo.23619172" target="_blank" rel="noopener">DOI</a></p>
+                    </article>
+                    <article class="tool">
+                        <h3>SWAT+ rev. 62 Portable Workflow</h3>
+                        <p data-i18n="sw.3">Self-contained Windows bundle for setting up, checking, calibrating, and evaluating SWAT+ models with pinned R packages.</p>
+                        <p class="tool__links"><a href="https://mr-eini.github.io/SWATplus62-Portable-Workflow/" target="_blank" rel="noopener" data-i18n="sw.site">Website</a> <a href="https://github.com/MR-Eini/SWATplus62-Portable-Workflow" target="_blank" rel="noopener">GitHub</a> <a href="https://doi.org/10.5281/zenodo.23619138" target="_blank" rel="noopener">DOI</a></p>
+                    </article>
+                </div>
+            </section>
+
             <section id="teaching" class="card">
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="teach.eyebrow">Mentorship</p>
@@ -302,38 +398,38 @@
                 <div class="card__header">
                     <p class="eyebrow" data-i18n="pubs.eyebrow">Selected Work</p>
                     <h2 data-i18n="pubs.title">Selected Publications</h2>
-                    <p class="muted" data-i18n="pubs.note">Recent highlights from more than three dozen peer-reviewed papers.</p>
+                    <p class="muted" data-i18n="pubs.note">Recent highlights from 35 journal publications.</p>
                 </div>
 
                 <ol class="styled-list">
                     <li>
-                        Salmani, H., Taherifar, A., Eini, M. R., Bouzidi, N., &amp; Pérez-Blanco, C. D. (2027).
+                        Salmani, H., Taherifar, A., <strong>Eini, M. R.</strong>, Bouzidi, N., &amp; Pérez-Blanco, C. D. (2027).
                         HydroPMP: a transparent, water-optional framework for district-scale agricultural policy modelling.
                         <em>Results in Engineering</em>, 33, 114573.
                         <a class="doi" href="https://doi.org/10.1016/j.rineng.2026.114573" target="_blank" rel="noopener">https://doi.org/10.1016/j.rineng.2026.114573</a>
                     </li>
                     <li>
-                        Eini, M. R., M. Piniewski, P. Braun, E. A. Chiaradia, C. Farkas, L. Honzak, P. Kassai et al. (2026).
+                        <strong>Eini, M. R.</strong>, Piniewski, M., Braun, P., Chiaradia, E. A., Farkas, C., Honzak, L., Kassai, P., et al. (2026).
                         Retention portfolios buffer climate impacts on floods, droughts, and water quality.
                         <em>Journal of Environmental Management</em>, 417, 130877.
                         <a class="doi" href="https://doi.org/10.1016/j.jenvman.2026.130877" target="_blank" rel="noopener">https://doi.org/10.1016/j.jenvman.2026.130877</a>
                     </li>
                     <li>
-                        Eini, M. R., Müller, B., &amp; Strauch, M. (2026).
+                        <strong>Eini, M. R.</strong>, Müller, B., &amp; Strauch, M. (2026).
                         From fixed calendars to dynamic triggers: climate-responsive field management with SWAT+ decision tables.
-                        <em>Journal of Hydrology</em>.
+                        <em>Journal of Hydrology</em>, 677, 135767.
                         <a class="doi" href="https://doi.org/10.1016/j.jhydrol.2026.135767" target="_blank" rel="noopener">https://doi.org/10.1016/j.jhydrol.2026.135767</a>
                     </li>
                     <li>
-                        Eini, M. R., Conradt, T., &amp; Piniewski, M. (2026).
+                        <strong>Eini, M. R.</strong>, Conradt, T., &amp; Piniewski, M. (2026).
                         Sequential hybridization enhances the reliability of a statistical crop yield model–exemplified by wheat and sugar beet yields in the provinces of Poland.
                         <em>Theoretical and Applied Climatology</em>, 157(6), 386.
                         <a class="doi" href="https://doi.org/10.1007/s00704-026-06322-8" target="_blank" rel="noopener">https://doi.org/10.1007/s00704-026-06322-8</a>
                     </li>
                     <li>
-                        Eini, M. R., Salmani, H., Ghezelayagh, P., Nodeh, M., &amp; Piniewski, M. (2026).
+                        <strong>Eini, M. R.</strong>, Salmani, H., Ghezelayagh, P., Nodeh, M., &amp; Piniewski, M. (2026).
                         Rising heavy precipitation extremes in Central European river basins under a high emission scenario.
-                        <em>Scientific Reports</em>.
+                        <em>Scientific Reports</em>, 16, 11233.
                         <a class="doi" href="https://doi.org/10.1038/s41598-026-45624-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-026-45624-9</a>
                     </li>
                 </ol>
@@ -366,6 +462,7 @@
 
     <script src="i18n.js?v={{ site.time | date: '%s' }}"></script>
     <script src="script.js?v={{ site.time | date: '%s' }}"></script>
+    <script src="map.js?v={{ site.time | date: '%s' }}"></script>
     <script src="flow.js?v={{ site.time | date: '%s' }}" defer></script>
     <script src="seasons.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>

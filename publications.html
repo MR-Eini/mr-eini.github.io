@@ -29,6 +29,7 @@
         <li><a href="index.html#education" data-i18n="nav.education">Education</a></li>
         <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
         <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="index.html#software" data-i18n="nav.software">Software</a></li>
         <li><a href="index.html#publications" data-i18n="nav.selected">Selected Publications</a></li>
         <li><a href="publications.html" data-i18n="nav.full">Full Publications</a></li>
         <li><a href="index.html#teaching" data-i18n="nav.teaching">Teaching</a></li>
@@ -61,6 +62,9 @@
         <a href="https://scholar.google.com/citations?user=8WN65OIAAAAJ&hl=en" target="_blank">
           Google Scholar
         </a>
+        <a href="https://orcid.org/0000-0002-3323-5952" target="_blank" rel="noopener">
+          ORCID
+        </a>
         <a href="https://www.scopus.com/authid/detail.uri?authorId=57207841053" target="_blank">
           Scopus
         </a>
@@ -82,261 +86,264 @@
       <article class="card">
         <h2 data-i18n="fp.published">Published and Accepted Articles</h2>
 
-        <ol class="styled-list publications-list">
-          <li>
-            Salmani, H., Taherifar, A., Eini, M. R., Bouzidi, N., & Pérez-Blanco, C. D. (2027).
+        <div class="pub-tools" id="pubTools" hidden>
+          <div class="pub-years" id="pubYears" role="group" data-i18n-attr="aria-label:pt.years" aria-label="Papers per year; select a year to filter"></div>
+          <input type="search" id="pubSearch" class="pub-search" data-i18n-attr="placeholder:pt.search,aria-label:pt.search" placeholder="Search title, author, or journal" aria-label="Search title, author, or journal" autocomplete="off">
+          <div class="pub-topics" id="pubTopics" role="group" data-i18n-attr="aria-label:pt.topics" aria-label="Topics">
+            <button type="button" data-topic="models" data-i18n="pt.models">SWAT &amp; process models</button>
+            <button type="button" data-topic="drought" data-i18n="pt.drought">Drought &amp; low flows</button>
+            <button type="button" data-topic="climate" data-i18n="pt.climate">Climate change &amp; extremes</button>
+            <button type="button" data-topic="crops" data-i18n="pt.crops">Crops &amp; agriculture</button>
+            <button type="button" data-topic="satellite" data-i18n="pt.satellite">Satellite &amp; gridded data</button>
+            <button type="button" data-topic="water" data-i18n="pt.water">Water management</button>
+            <button type="button" data-topic="peat" data-i18n="pt.peat">Peatlands &amp; karst</button>
+          </div>
+          <div class="pub-status">
+            <span id="pubCount" aria-live="polite"></span>
+            <button type="button" id="pubReset" class="link-btn" data-i18n="pt.reset" hidden>Clear filters</button>
+            <a href="publications.bib" download data-i18n="pt.all">Download all (BibTeX)</a>
+          </div>
+        </div>
+
+        <ol class="styled-list publications-list" id="pubList">
+          <li data-key="salmani2027hydropmp" data-year="2027" data-topics="crops water">
+            Salmani, H., Taherifar, A., <strong>Eini, M. R.</strong>, Bouzidi, N., &amp; Pérez-Blanco, C. D. (2027).
             HydroPMP: a transparent, water-optional framework for district-scale agricultural policy modelling.
             <em>Results in Engineering</em>, 33, 114573.
             <a class="doi" href="https://doi.org/10.1016/j.rineng.2026.114573" target="_blank" rel="noopener">https://doi.org/10.1016/j.rineng.2026.114573</a>
           </li>
 
-          <li>
-            Eini, M. R., M. Piniewski, P. Braun, E. A. Chiaradia, C. Farkas, L. Honzak, P. Kassai et al. (2026).
+          <li data-key="eini2026retention" data-year="2026" data-topics="models drought climate water">
+            <strong>Eini, M. R.</strong>, Piniewski, M., Braun, P., Chiaradia, E. A., Farkas, C., Honzak, L., Kassai, P., et al. (2026).
             Retention portfolios buffer climate impacts on floods, droughts, and water quality.
             <em>Journal of Environmental Management</em>, 417, 130877.
             <a class="doi" href="https://doi.org/10.1016/j.jenvman.2026.130877" target="_blank" rel="noopener">https://doi.org/10.1016/j.jenvman.2026.130877</a>
           </li>
 
-          <li>
-            Eini, M. R., Müller, B., & Strauch, M. (2026).
+          <li data-key="eini2026from" data-year="2026" data-topics="models crops climate">
+            <strong>Eini, M. R.</strong>, Müller, B., &amp; Strauch, M. (2026).
             From fixed calendars to dynamic triggers: climate-responsive field management with SWAT+ decision tables.
-            <em>Journal of Hydrology</em>.
+            <em>Journal of Hydrology</em>, 677, 135767.
             <a class="doi" href="https://doi.org/10.1016/j.jhydrol.2026.135767" target="_blank" rel="noopener">https://doi.org/10.1016/j.jhydrol.2026.135767</a>
           </li>
 
-          <li>
-            Eini, M. R., Conradt, T., & Piniewski, M. (2026). 
+          <li data-key="eini2026sequential" data-year="2026" data-topics="crops drought" data-place="poland">
+            <strong>Eini, M. R.</strong>, Conradt, T., &amp; Piniewski, M. (2026).
             Sequential hybridization enhances the reliability of a statistical crop yield model–exemplified by wheat and sugar beet yields in the provinces of Poland.
             <em>Theoretical and Applied Climatology</em>, 157(6), 386.
             <a class="doi" href="https://doi.org/10.1007/s00704-026-06322-8" target="_blank" rel="noopener">https://doi.org/10.1007/s00704-026-06322-8</a>
           </li>
-          
-          <li>
-            Eini, M. R., Salmani, H., Ghezelayagh, P., Nodeh, M., & Piniewski, M. (2026).
+
+          <li data-key="eini2026rising" data-year="2026" data-topics="climate" data-place="poland">
+            <strong>Eini, M. R.</strong>, Salmani, H., Ghezelayagh, P., Nodeh, M., &amp; Piniewski, M. (2026).
             Rising heavy precipitation extremes in Central European river basins under a high emission scenario.
-            <em>Scientific Reports</em>.
+            <em>Scientific Reports</em>, 16, 11233.
             <a class="doi" href="https://doi.org/10.1038/s41598-026-45624-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-026-45624-9</a>
           </li>
 
-          <li>
-            Piniewski, M., Čerkasova, N., Plunge, S., Strauch, M., Schürz, C., Braun, P.,
-            Chiaradia, E. A., Eichenberger, J., Eini, M. R., Farkas, C., Forio, M. A., et al. (2026).
+          <li data-key="piniewski2026enhanced" data-year="2026" data-topics="models crops">
+            Piniewski, M., Čerkasova, N., Plunge, S., Strauch, M., Schürz, C., Braun, P., Chiaradia, E. A., Eichenberger, J., <strong>Eini, M. R.</strong>, Farkas, C., Forio, M. A., et al. (2026).
             Enhanced crop calibration for SWAT+: evaluating water, sediment and nutrient impacts across ten European catchments.
-            <em>Environmental Modelling & Software</em>, 196, 106794.
+            <em>Environmental Modelling &amp; Software</em>, 196, 106794.
             <a class="doi" href="https://doi.org/10.1016/j.envsoft.2025.106794" target="_blank" rel="noopener">https://doi.org/10.1016/j.envsoft.2025.106794</a>
           </li>
 
-          <li>
-            Delavar, M., Morid, S., Zaghiyan, M. R., & Eini, M. R. (2025).
+          <li data-key="delavar2025climate" data-year="2025" data-topics="water climate" data-place="iran">
+            Delavar, M., Morid, S., Zaghiyan, M. R., &amp; <strong>Eini, M. R.</strong> (2025).
             Climate change and intensified irrigation as drivers of water imbalance in a large dry basin with two vanishing lakes in Iran.
             <em>Environment, Development and Sustainability</em>.
             <a class="doi" href="https://doi.org/10.1007/s10668-025-06867-0" target="_blank" rel="noopener">https://doi.org/10.1007/s10668-025-06867-0</a>
           </li>
 
-          <li>
-            Kalaki, M. F., Delavar, M., Farokhnia, A., Morid, S., Kuchak, V. S.,
-            Hajihosseini, H., Shahbazi, A., Nourmohammadi, F., Motamedi, A., & Eini, M. R. (2025).
-            An ensemble multi-model approach for long-term river flow forecasting in managed basins of the Middle East:
-            Insights from the Karkheh River Basin.
-            <em>Journal of Hydrology</em>, 132846.
+          <li data-key="fallahkalaki2025ensemble" data-year="2025" data-topics="models water" data-place="karkheh">
+            Kalaki, M. F., Delavar, M., Farokhnia, A., Morid, S., Kuchak, V. S., Hajihosseini, H., Shahbazi, A., Nourmohammadi, F., Motamedi, A., &amp; <strong>Eini, M. R.</strong> (2025).
+            An ensemble multi-model approach for long-term river flow forecasting in managed basins of the Middle East: Insights from the Karkheh River Basin.
+            <em>Journal of Hydrology</em>, 654, 132846.
             <a class="doi" href="https://doi.org/10.1016/j.jhydrol.2025.132846" target="_blank" rel="noopener">https://doi.org/10.1016/j.jhydrol.2025.132846</a>
           </li>
 
-          <li>
-            Tomczyk, A. M., Piniewski, M., & Eini, M. R. (2025).
+          <li data-key="tomczyk2025past" data-year="2025" data-topics="climate" data-place="poland">
+            Tomczyk, A. M., Piniewski, M., &amp; <strong>Eini, M. R.</strong> (2025).
             Past and future changes in maximum air temperature and cold days in winter in Poland.
-            <em>Acta Geophysica</em>.
+            <em>Acta Geophysica</em>, 73, 3663–3675.
             <a class="doi" href="https://doi.org/10.1007/s11600-025-01538-0" target="_blank" rel="noopener">https://doi.org/10.1007/s11600-025-01538-0</a>
           </li>
 
-          <li>
-            Ghezelayagh, P., Eini, M. R., & Grygoruk, M. (2025).
-            Assessing carbon accumulation through peat vertical displacement:
-            The influence of climate and land use across diverse peatland characteristics.
+          <li data-key="ghezelayagh2025assessing" data-year="2025" data-topics="peat">
+            Ghezelayagh, P., <strong>Eini, M. R.</strong>, &amp; Grygoruk, M. (2025).
+            Assessing carbon accumulation through peat vertical displacement: The influence of climate and land use across diverse peatland characteristics.
             <em>Science of The Total Environment</em>, 958, 178132.
             <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2024.178132" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2024.178132</a>
           </li>
 
-          <li>
-            Marcinkowski, P., Eini, M. R., Venegas-Cordero, N., Jefimow, M., & Piniewski, M. (2024).
-            Diverging projections of future droughts in high-end climate scenarios for different potential evapotranspiration methods:
-            A national-scale assessment for Poland.
+          <li data-key="marcinkowski2024diverging" data-year="2024" data-topics="drought climate" data-place="poland">
+            Marcinkowski, P., <strong>Eini, M. R.</strong>, Venegas-Cordero, N., Jefimow, M., &amp; Piniewski, M. (2024).
+            Diverging projections of future droughts in high-end climate scenarios for different potential evapotranspiration methods: A national-scale assessment for Poland.
             <em>International Journal of Climatology</em>, 44(16), 5902–5917.
             <a class="doi" href="https://doi.org/10.1002/joc.8674" target="_blank" rel="noopener">https://doi.org/10.1002/joc.8674</a>
           </li>
 
-          <li>
-            Khaledi-Alamdari, M., Fakheri-Fard, A., Majnooni-Heris, A., & Eini, M. R. (2024).
-            Analyzing the impact of climatic conditions on rainfed wheat yield in northwest Iran:
-            A parametric and nonparametric approach.
-            <em>Journal of Water and Climate Change</em>.
+          <li data-key="khaledialamdari2024analyzing" data-year="2024" data-topics="crops climate" data-place="nwiran">
+            Khaledi-Alamdari, M., Fakheri-Fard, A., Majnooni-Heris, A., &amp; <strong>Eini, M. R.</strong> (2024).
+            Analyzing the impact of climatic conditions on rainfed wheat yield in northwest Iran: A parametric and nonparametric approach.
+            <em>Journal of Water and Climate Change</em>, 15(12), 5957–5972.
             <a class="doi" href="https://doi.org/10.2166/wcc.2024.519" target="_blank" rel="noopener">https://doi.org/10.2166/wcc.2024.519</a>
           </li>
 
-          <li>
-            Ghezelayagh, P., Oleszczuk, R., Stachowicz, M., Eini, M. R., Kamocki, A.,
-            Banaszuk, P., & Grygoruk, M. (2024).
-            Developing a remote-sensing-based indicator for peat soil vertical displacement:
-            A case study in the Biebrza Valley, Poland.
+          <li data-key="ghezelayagh2024developing" data-year="2024" data-topics="peat satellite" data-place="biebrza">
+            Ghezelayagh, P., Oleszczuk, R., Stachowicz, M., <strong>Eini, M. R.</strong>, Kamocki, A., Banaszuk, P., &amp; Grygoruk, M. (2024).
+            Developing a remote-sensing-based indicator for peat soil vertical displacement: A case study in the Biebrza Valley, Poland.
             <em>Ecological Indicators</em>, 166, 112305.
             <a class="doi" href="https://doi.org/10.1016/j.ecolind.2024.112305" target="_blank" rel="noopener">https://doi.org/10.1016/j.ecolind.2024.112305</a>
           </li>
 
-          <li>
-            Delavar, M., Raeisi, L., Eini, M. R., Morid, S., Mohammadi, H., & Abbasi, H. (2024).
-            Assessing the effectiveness of water-saving plans at the farm and basin level using agrohydrological modeling
-            and water-accounting approaches.
+          <li data-key="delavar2024assessing" data-year="2024" data-topics="models crops water">
+            Delavar, M., Raeisi, L., <strong>Eini, M. R.</strong>, Morid, S., Mohammadi, H., &amp; Abbasi, H. (2024).
+            Assessing the effectiveness of water-saving plans at the farm and basin level using agrohydrological modeling and water-accounting approaches.
             <em>Journal of Irrigation and Drainage Engineering</em>, 150(4), 04024009.
             <a class="doi" href="https://doi.org/10.1061/jidedh.ireng-10110" target="_blank" rel="noopener">https://doi.org/10.1061/jidedh.ireng-10110</a>
           </li>
 
-          <li>
-            Eini, M. R., Rahmati Ziveh, A., Salmani, H., Mujahid, S., Ghezelayagh, P., & Piniewski, M. (2023).
+          <li data-key="eini2023detecting" data-year="2023" data-topics="drought satellite" data-place="poland">
+            <strong>Eini, M. R.</strong>, Rahmati Ziveh, A., Salmani, H., Mujahid, S., Ghezelayagh, P., &amp; Piniewski, M. (2023).
             Detecting drought events over a region in Central Europe using a regional and two satellite-based precipitation datasets.
             <em>Agricultural and Forest Meteorology</em>, 342, 109733.
             <a class="doi" href="https://doi.org/10.1016/j.agrformet.2023.109733" target="_blank" rel="noopener">https://doi.org/10.1016/j.agrformet.2023.109733</a>
           </li>
 
-          <li>
-            Eini, M. R., Najminejad, F., & Piniewski, M. (2023).
+          <li data-key="eini2023direct" data-year="2023" data-topics="drought climate">
+            <strong>Eini, M. R.</strong>, Najminejad, F., &amp; Piniewski, M. (2023).
             Direct and indirect simulating and projecting hydrological drought using a supervised machine learning method.
-            <em>Science of The Total Environment</em>, 165523.
+            <em>Science of The Total Environment</em>, 898, 165523.
             <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2023.165523" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2023.165523</a>
           </li>
 
-          <li>
-            Szyga-Pluta, K., Tomczyk, A. M., Piniewski, M., & Eini, M. R. (2023).
+          <li data-key="szygapluta2023past" data-year="2023" data-topics="climate crops" data-place="poland">
+            Szyga-Pluta, K., Tomczyk, A. M., Piniewski, M., &amp; <strong>Eini, M. R.</strong> (2023).
             Past and future changes in the start, end, and duration of the growing season in Poland.
-            <em>Acta Geophysica</em>.
+            <em>Acta Geophysica</em>, 71, 3041–3055.
             <a class="doi" href="https://doi.org/10.1007/s11600-023-01117-1" target="_blank" rel="noopener">https://doi.org/10.1007/s11600-023-01117-1</a>
           </li>
 
-          <li>
-            Eini, M. R., Massari, C., & Piniewski, M. (2023).
-            Satellite-based soil moisture could enhance the reliability of agro-hydrological modeling
-            in large transboundary river basins.
-            <em>Science of The Total Environment</em>, 162396.
+          <li data-key="eini2023satellite" data-year="2023" data-topics="satellite models crops">
+            <strong>Eini, M. R.</strong>, Massari, C., &amp; Piniewski, M. (2023).
+            Satellite-based soil moisture enhances the reliability of agro-hydrological modeling in large transboundary river basins.
+            <em>Science of The Total Environment</em>, 873, 162396.
             <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2023.162396" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2023.162396</a>
           </li>
 
-          <li>
-            Salmani, H., Javadi, S., Eini, M. R., & Golmohammadi, G. (2023).
-            Compilation simulation of surface water and groundwater resources using the SWAT-MODFLOW model for a karstic basin.
-            <em>Hydrogeology Journal</em>.
+          <li data-key="salmani2023compilation" data-year="2023" data-topics="peat models" data-place="iran">
+            Salmani, H., Javadi, S., <strong>Eini, M. R.</strong>, &amp; Golmohammadi, G. (2023).
+            Compilation simulation of surface water and groundwater resources using the SWAT-MODFLOW model for a karstic basin in Iran.
+            <em>Hydrogeology Journal</em>, 31, 571–587.
             <a class="doi" href="https://doi.org/10.1007/s10040-023-02620-x" target="_blank" rel="noopener">https://doi.org/10.1007/s10040-023-02620-x</a>
           </li>
 
-          <li>
-            Eini, M. R., Motehayeri, S. M. S., Rahmati, A., & Piniewski, M. (2023).
+          <li data-key="eini2023evaluation" data-year="2023" data-topics="satellite crops">
+            <strong>Eini, M. R.</strong>, Motehayeri, S. M. S., Rahmati, A., &amp; Piniewski, M. (2023).
             Evaluation of the accuracy of satellite-based rainfed wheat yield dataset over an area with complex geography.
             <em>Journal of Arid Environments</em>, 212, 104963.
             <a class="doi" href="https://doi.org/10.1016/j.jaridenv.2023.104963" target="_blank" rel="noopener">https://doi.org/10.1016/j.jaridenv.2023.104963</a>
           </li>
 
-          <li>
-            Eini, M. R., Salmani, H., & Piniewski, M. (2023).
+          <li data-key="eini2023comparison" data-year="2023" data-topics="crops models climate">
+            <strong>Eini, M. R.</strong>, Salmani, H., &amp; Piniewski, M. (2023).
             Comparison of process-based and statistical approaches for simulation and projections of rainfed crop yields.
             <em>Agricultural Water Management</em>, 277, 108107.
             <a class="doi" href="https://doi.org/10.1016/j.agwat.2022.108107" target="_blank" rel="noopener">https://doi.org/10.1016/j.agwat.2022.108107</a>
           </li>
 
-          <li>
-            Piniewski, M., Eini, M. R., Chattopadhyay, S., Okruszko, T., & Kundzewicz, Z. W. (2022).
+          <li data-key="piniewski2022there" data-year="2022" data-topics="drought climate" data-place="poland">
+            Piniewski, M., <strong>Eini, M. R.</strong>, Chattopadhyay, S., Okruszko, T., &amp; Kundzewicz, Z. W. (2022).
             Is there a coherence in observed and projected changes in riverine low flow indices across Central Europe?
-            <em>Earth-Science Reviews</em>, 104187.
+            <em>Earth-Science Reviews</em>, 233, 104187.
             <a class="doi" href="https://doi.org/10.1016/j.earscirev.2022.104187" target="_blank" rel="noopener">https://doi.org/10.1016/j.earscirev.2022.104187</a>
           </li>
 
-          <li>
-            Eini, M. R., Rahmati, A., Salmani, H., Brocca, L., & Piniewski, M. (2022).
-            Detecting characteristics of extreme precipitation events using regional and satellite-based precipitation gridded datasets
-            over a region in Central Europe.
-            <em>Science of The Total Environment</em>, 158497.
+          <li data-key="eini2022detecting" data-year="2022" data-topics="climate satellite" data-place="poland">
+            <strong>Eini, M. R.</strong>, Rahmati, A., Salmani, H., Brocca, L., &amp; Piniewski, M. (2022).
+            Detecting characteristics of extreme precipitation events using regional and satellite-based precipitation gridded datasets over a region in Central Europe.
+            <em>Science of The Total Environment</em>, 852, 158497.
             <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2022.158497" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2022.158497</a>
           </li>
 
-          <li>
-            Delavar, M., Eini, M. R., Kuchak, V. S., Zaghiyan, M. R., Shahbazi, A.,
-            Nourmohammadi, F., & Motamedi, A. (2022).
+          <li data-key="delavar2022model" data-year="2022" data-topics="water models">
+            Delavar, M., <strong>Eini, M. R.</strong>, Kuchak, V. S., Zaghiyan, M. R., Shahbazi, A., Nourmohammadi, F., &amp; Motamedi, A. (2022).
             Model-based water accounting for integrated assessment of water resources systems at the basin scale.
             <em>Science of The Total Environment</em>, 830, 154810.
             <a class="doi" href="https://doi.org/10.1016/j.scitotenv.2022.154810" target="_blank" rel="noopener">https://doi.org/10.1016/j.scitotenv.2022.154810</a>
           </li>
 
-          <li>
-            Eini, M. R., Rahmati, A., & Piniewski, M. (2022).
-            Hydrological application and accuracy evaluation of PERSIANN satellite-based precipitation estimates
-            over a humid continental climate catchment.
+          <li data-key="eini2022hydrological" data-year="2022" data-topics="satellite models">
+            <strong>Eini, M. R.</strong>, Rahmati, A., &amp; Piniewski, M. (2022).
+            Hydrological application and accuracy evaluation of PERSIANN satellite-based precipitation estimates over a humid continental climate catchment.
             <em>Journal of Hydrology: Regional Studies</em>, 41, 101109.
             <a class="doi" href="https://doi.org/10.1016/j.ejrh.2022.101109" target="_blank" rel="noopener">https://doi.org/10.1016/j.ejrh.2022.101109</a>
           </li>
 
-          <li>
-            Tomczyk, A. M., Piniewski, M., Eini, M. R., & Bednorz, E. (2022).
+          <li data-key="tomczyk2022projections" data-year="2022" data-topics="climate" data-place="poland">
+            Tomczyk, A. M., Piniewski, M., <strong>Eini, M. R.</strong>, &amp; Bednorz, E. (2022).
             Projections of changes in maximum air temperature and hot days in Poland.
             <em>International Journal of Climatology</em>, 42(10), 5242–5254.
             <a class="doi" href="https://doi.org/10.1002/joc.7530" target="_blank" rel="noopener">https://doi.org/10.1002/joc.7530</a>
           </li>
 
-          <li>
-            Eini, M. R., Olyaei, M. A., Kamyab, T., Teymoori, J., Brocca, L., & Piniewski, M. (2021).
+          <li data-key="eini2021evaluating" data-year="2021" data-topics="satellite" data-place="iran">
+            <strong>Eini, M. R.</strong>, Olyaei, M. A., Kamyab, T., Teymoori, J., Brocca, L., &amp; Piniewski, M. (2021).
             Evaluating three non-gauge-corrected satellite precipitation estimates by a regional gauge interpolated dataset over Iran.
             <em>Journal of Hydrology: Regional Studies</em>, 38, 100942.
             <a class="doi" href="https://doi.org/10.1016/j.ejrh.2021.100942" target="_blank" rel="noopener">https://doi.org/10.1016/j.ejrh.2021.100942</a>
           </li>
 
-          <li>
-            Eini, M. R., Javadi, S., Hashemy Shahdany, M., & Kisi, O. (2020).
-            Comprehensive assessment and scenario simulation for future of the hydrological processes in Dez River Basin, Iran.
-            <em>Water Supply</em>.
+          <li data-key="eini2020comprehensive" data-year="2020" data-topics="models climate" data-place="dez">
+            <strong>Eini, M. R.</strong>, Javadi, S., Hashemy Shahdany, M., &amp; Kisi, O. (2020).
+            Comprehensive assessment and scenario simulation for the future of the hydrological processes in Dez River Basin, Iran.
+            <em>Water Supply</em>, 21(3), 1157–1176.
             <a class="doi" href="https://doi.org/10.2166/ws.2020.363" target="_blank" rel="noopener">https://doi.org/10.2166/ws.2020.363</a>
           </li>
 
-          <li>
-            Eini, M. R., Javadi, S., Delavar, M., Gassman, P. W., & Jarihani, B. (2020).
-            Development of alternative SWAT-based models for simulating water budget components and streamflow
-            for a karstic-influenced watershed.
+          <li data-key="eini2020development" data-year="2020" data-topics="peat models">
+            <strong>Eini, M. R.</strong>, Javadi, S., Delavar, M., Gassman, P. W., &amp; Jarihani, B. (2020).
+            Development of alternative SWAT-based models for simulating water budget components and streamflow for a karstic-influenced watershed.
             <em>Catena</em>, 195, 104801.
             <a class="doi" href="https://doi.org/10.1016/j.catena.2020.104801" target="_blank" rel="noopener">https://doi.org/10.1016/j.catena.2020.104801</a>
           </li>
 
-          <li>
-            Eini, M. R., Javadi, S., Delavar, M., Monteiro, J. A. F., & Darand, M. (2019).
+          <li data-key="eini2019high" data-year="2019" data-topics="satellite models" data-place="maharlu">
+            <strong>Eini, M. R.</strong>, Javadi, S., Delavar, M., Monteiro, J. A. F., &amp; Darand, M. (2019).
             High accuracy of precipitation reanalyses resulted in good river discharge simulations in a semi-arid basin.
             <em>Ecological Engineering</em>, 131, 107–119.
             <a class="doi" href="https://doi.org/10.1016/j.ecoleng.2019.03.005" target="_blank" rel="noopener">https://doi.org/10.1016/j.ecoleng.2019.03.005</a>
           </li>
 
-          <li>
-            Eini, M. R. (2019).
+          <li data-key="eini2019discussion" data-year="2019" data-topics="climate">
+            <strong>Eini, M. R.</strong> (2019).
             Discussion of “Intra- and interannual streamflow variations of Wardha watershed under changing climate”.
-            <em>ISH Journal of Hydraulic Engineering</em>.
-            <a class="doi" href="https://doi.org/10.1080/09715010.2018.1473057" target="_blank" rel="noopener">https://doi.org/10.1080/09715010.2018.1473057</a>
+            <em>ISH Journal of Hydraulic Engineering</em>, 27(4), 474–475.
+            <a class="doi" href="https://doi.org/10.1080/09715010.2018.1564376" target="_blank" rel="noopener">https://doi.org/10.1080/09715010.2018.1564376</a>
           </li>
 
-          <li>
-            Eini, M. R., Javadi, S., & Delavar, M. (2018).
-            Evaluating the performance of CRU and NCEP CFSR global reanalysis climate datasets in hydrological simulation by SWAT model:
-            Case study, Maharlu Basin.
-            <em>Water Resources Research</em>, 14(1), 32–44. In Persian.
+          <li data-key="eini2018evaluating" data-year="2018" data-topics="satellite models" data-place="maharlu">
+            <strong>Eini, M. R.</strong>, Javadi, S., &amp; Delavar, M. (2018).
+            Evaluating the performance of CRU and NCEP CFSR global reanalysis climate datasets in hydrological simulation by SWAT model: Case study, Maharlu Basin.
+            <em>Iran-Water Resources Research</em>, 14(1), 32–44. In Persian.
           </li>
 
-          <li>
-            Eini, M. R., Javadi, S., Delavar, M., & Darand, M. (2018).
+          <li data-key="eini2018assessment" data-year="2018" data-topics="satellite models drought">
+            <strong>Eini, M. R.</strong>, Javadi, S., Delavar, M., &amp; Darand, M. (2018).
             Assessment of Asfezari national database precipitation data in runoff evaluation and regional drought monitoring.
             <em>Iranian Journal of EcoHydrology</em>, 5(1), 95–110. In Persian.
           </li>
 
-          <li>
-            Eini, M. R., Javadi, S., & Delavar, M. (2019).
+          <li data-key="eini2019development" data-year="2019" data-topics="peat models">
+            <strong>Eini, M. R.</strong>, Javadi, S., &amp; Delavar, M. (2019).
             Development of comprehensive karstic watershed model to estimate and refine components of the water balance.
             <em>Iran-Water Resources Research</em>, 14(5), 133–145. In Persian.
           </li>
 
-          <li>
-            Eini, M. R., Javadi, S., Delavar, M., & Darand, M. (2019).
-            Accuracy assessment of the PERSIANN-CDR satellite precipitation database for runoff simulation
-            using the SWAT model in Maharlu Basin.
+          <li data-key="eini2019accuracy" data-year="2019" data-topics="satellite models" data-place="maharlu">
+            <strong>Eini, M. R.</strong>, Javadi, S., Delavar, M., &amp; Darand, M. (2019).
+            Accuracy assessment of the PERSIANN-CDR satellite precipitation database for runoff simulation using the SWAT model in Maharlu Basin.
             <em>Journal of Physical Geography Research Quarterly</em>. In Persian.
           </li>
         </ol>
@@ -400,6 +407,7 @@
   </footer>
 
   <script src="i18n.js?v={{ site.time | date: '%s' }}"></script>
+  <script src="pubs.js?v={{ site.time | date: '%s' }}"></script>
   <script src="script.js?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>
